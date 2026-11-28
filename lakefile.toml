@@ -1,0 +1,13 @@
+name = "FourColorIndependentAudit"
+version = "0.1.0"
+defaultTargets = ["FourColorAudit"]
+
+[[require]]
+name = "FourColorPlanarity"
+path = "upstream/fourcolor"
+
+[[lean_lib]]
+name = "FourColorStudy"
+
+[[lean_lib]]
+name = "FourColorAudit"

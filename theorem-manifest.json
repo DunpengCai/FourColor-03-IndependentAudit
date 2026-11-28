@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "specification": [
+    {
+      "name": "FourColorStudy.PlaneDrawing",
+      "module": "FourColorStudy.GraphTarget"
+    },
+    {
+      "name": "FourColorStudy.IsPlaneEmbeddable",
+      "module": "FourColorStudy.GraphTarget"
+    },
+    {
+      "name": "FourColorStudy.GraphFourColorStatement",
+      "module": "FourColorStudy.GraphTarget"
+    },
+    {
+      "name": "FourColorStudy.MapFourColorStatement",
+      "module": "FourColorStudy.MapTarget"
+    },
+    {
+      "name": "FourColorAudit.Drawing",
+      "module": "FourColorAudit.Spec"
+    },
+    {
+      "name": "FourColorAudit.IsPlanar",
+      "module": "FourColorAudit.Spec"
+    },
+    {
+      "name": "FourColorAudit.FourColorStatement",
+      "module": "FourColorAudit.Spec"
+    }
+  ],
+  "theorems": [
+    {
+      "name": "FourColorAudit.planar_iff_baseline",
+      "module": "FourColorAudit.StatementMatch",
+      "paper": "1",
+      "kind": "equivalence"
+    },
+    {
+      "name": "FourColorAudit.fourColor_iff_baseline",
+      "module": "FourColorAudit.StatementMatch",
+      "paper": "2",
+      "kind": "equivalence"
+    },
+    {
+      "name": "FourColorAudit.fourColor_of_map",
+      "module": "FourColorAudit.StatementMatch",
+      "paper": "3",
+      "kind": "conditional-map"
+    },
+    {
+      "name": "FourColorAudit.fourColor_independent",
+      "module": "FourColorAudit.EndpointAudit",
+      "paper": "4",
+      "kind": "closed"
+    },
+    {
+      "name": "FourColorStudy.fourColorGraph",
+      "module": "FourColorStudy.GraphFinal",
+      "paper": null,
+      "kind": "closed"
+    },
+    {
+      "name": "FourColorStudy.fourColorMap",
+      "module": "FourColorStudy.Final",
+      "paper": null,
+      "kind": "closed"
+    },
+    {
+      "name": "FourColorStudy.graphFourColorStatement_of_mapFourColor",
+      "module": "FourColorStudy.GraphBridge",
+      "paper": null,
+      "kind": "conditional-map"
+    },
+    {
+      "name": "FourColorStudy.IsPlaneEmbeddable.nonempty_region_model",
+      "module": "FourColorStudy.GraphSites",
+      "paper": null,
+      "kind": "geometric"
+    },
+    {
+      "name": "FourColorStudy.PlaneRegionModel.colorable_of_mapFourColor",
+      "module": "FourColorStudy.GraphRegions",
+      "paper": null,
+      "kind": "conditional-map"
+    },
+    {
+      "name": "FourColor.RealPlane.four_color",
+      "module": "Solution",
+      "paper": null,
+      "kind": "closed"
+    },
+    {
+      "name": "FourColor.RealPlane.four_color_finite",
+      "module": "FourColor.FourColorThm",
+      "paper": null,
+      "kind": "closed"
+    },
+    {
+      "name": "FourColor.four_color_hypermap",
+      "module": "FourColor.FourColorThm",
+      "paper": null,
+      "kind": "closed"
+    },
+    {
+      "name": "FourColor.reducibility_holds",
+      "module": "FourColor.FourColorThm",
+      "paper": null,
+      "kind": "closed"
+    }
+  ],
+  "permittedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

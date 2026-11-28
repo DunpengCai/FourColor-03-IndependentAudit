@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{booktabs,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage[backend=biber,style=numeric,sorting=none,maxbibnames=10]{biblatex}
+\addbibresource{references.bib}
+\setmainfont{Latin Modern Roman}
+\newtheorem{theorem}{Theorem}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\leanname}[1]{\nolinkurl{#1}}
+\title{An Independent Specification Audit of a Lean Four-Color Formalization}
+\author{Dunpeng Cai}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A verification of the Four-Color Theorem depends on the interpretation of the formal
+planarity predicate as well as on the accepted proof. We independently specify a
+geometric drawing of a finite simple graph in Lean 4 and prove that its existence is
+equivalent to FourColorStudy's plane embeddability. The comparison makes explicit how
+to identify the two orientations of each edge. It gives an independently phrased
+colorability theorem by composition with the frozen project endpoint. We describe
+an archive-based rebuild and a fail-closed audit for theorem types, transitive axioms,
+certificate dependencies, and deliberately invalid checking inputs.
+\end{abstract}
+
+\section{Scope and prior work}
+
+The graph statement considered here is that every finite simple graph admitting a plane
+drawing has a proper vertex coloring with at most four colors. Robertson, Sanders,
+Seymour, and Thomas give a proof based on reducible configurations and
+discharging~\cite{rsst1997}. Gonthier formalizes a closely related argument in
+Coq~\cite{gonthier2008}. The Barish Lean port supplies a real-plane map theorem,
+and FourColorStudy composes it with a geometric graph-to-map
+argument~\cite{barish,fourcolorstudy}. Recent work of Inoue et al.\ develops
+near-linear and linear algorithms for finding such
+colorings~\cite{inoue2026near,inoue2026linear}. Our statement asserts the
+existence of a coloring.
+
+The object under audit is a finite graph with a geometric realization. The three
+endpoints are the closed real-plane map theorem, the closed geometric graph theorem,
+and the conditional implication from map coloring to graph coloring. The conditional
+statement is retained as such in the specification comparison. The theorem asserting
+the independent graph formulation inherits the proof of the closed endpoints.
+
+\section{Geometric specification}
+
+Let \(G=(V,E)\) be a simple undirected graph over a finite vertex type \(V\).
+A drawing consists of an injective point map \(p:V\to\mathbb R^2\) and, for each
+oriented adjacency \(uv\), an injective continuous path
+\[
+   a_{uv}:[0,1]\longrightarrow\mathbb R^2,\qquad
+   a_{uv}(0)=p(u),\quad a_{uv}(1)=p(v).
+\]
+Lean's \leanname{Path} includes continuity and both endpoint conditions. An edge image
+may contain a vertex image only if that vertex is an endpoint. If two arcs with
+distinct unordered endpoint pairs meet at a point, that point must be the image
+of a vertex common to both endpoint pairs. In particular, testing the two orientations
+of the same edge against this criterion would be incorrect. The independent record
+allows both orientations to start with separately specified arcs.
+
+Write \(P(G)\) for existence of this drawing, and write \(P_0(G)\) for the
+baseline predicate \leanname{FourColorStudy.IsPlaneEmbeddable}. The baseline
+form of the intersection test is a set inclusion in an intersection of two
+two-element sets. Its path for \(vu\) also equals the reverse of its path for \(uv\).
+The independent specification encodes intersections through a witness vertex
+and makes reverse compatibility a consequence of a normalization.
+
+\begin{theorem}\label{thm:drawing}
+For every finite simple graph \(G\), \(P(G)\) holds if and only if \(P_0(G)\) holds.
+\end{theorem}
+
+\begin{proof}
+Choose an injective numbering \(r:V\hookrightarrow \mathrm{Fin}(n)\).
+An adjacency has distinct endpoints, so precisely one of \(r(u)<r(v)\) and
+\(r(v)<r(u)\) holds. Use the input arc from lower to higher rank for each
+undirected edge and its parameter reversal for the opposite orientation. Reversal
+preserves the image and injectivity, and reversing twice restores the original
+path. Thus the nonincident-vertex condition is preserved. The intersection
+condition uses the input orientations selected according to \(r\). Changing the
+orientation of either pair preserves the predicate of distinct unordered
+endpoints. The shared vertex witness gives membership in both endpoint-image
+sets. Conversely, start with a baseline drawing. The point map is injective.
+An intersection lying in both endpoint-image sets is the image of one endpoint
+of each. Injectivity of the point map identifies those endpoints as a common
+vertex, providing the witness for the independent record.
+\end{proof}
+
+The definition is uniform in all finite vertex types, including the empty type.
+There is no connectivity premise. In particular an isolated vertex is still
+represented by a point distinct from every other vertex point and away from
+unrelated arcs. A four-coloring is an assignment to \(\mathrm{Fin}(4)\) that
+separates adjacent vertices. Color labels can be unused.
+
+\section{Endpoint comparison}
+
+Let \(\mathcal C\) be \(\forall G,\ P(G)\Rightarrow\operatorname{Colorable}_4(G)\),
+with \(G\) varying over all finite simple graphs. Let \(\mathcal C_0\) be the
+FourColorStudy graph proposition, given as a function into \(\mathrm{Fin}(4)\)
+with a pointwise adjacency predicate. Let \(\mathcal M\) denote its real-plane
+map proposition. The two endpoint examples in \leanname{EndpointAudit.lean}
+also type-check the expanded map and graph statements directly.
+
+\begin{theorem}\label{thm:equiv}
+The independent graph proposition \(\mathcal C\) is equivalent to \(\mathcal C_0\).
+\end{theorem}
+
+\begin{proof}
+Transport planarity with Theorem~\ref{thm:drawing} and identify the
+\leanname{SimpleGraph.Colorable} proposition with the baseline function-based
+assignment via its properness lemma.
+\end{proof}
+
+\begin{theorem}\label{thm:conditional}
+If \(\mathcal M\) holds, then \(\mathcal C\) holds.
+\end{theorem}
+
+\begin{proof}
+The FourColorStudy bridge obtains the baseline graph proposition from
+\(\mathcal M\). Apply the reverse implication of Theorem~\ref{thm:equiv}.
+\end{proof}
+
+\begin{theorem}\label{thm:fourcolor}
+The independent graph four-color proposition \(\mathcal C\) holds.
+\end{theorem}
+
+\begin{proof}
+Apply the reverse implication of Theorem~\ref{thm:equiv} to the frozen
+FourColorStudy graph endpoint.
+\end{proof}
+
+\begin{table}[htbp]
+\small
+\centering
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+Theorem & Lean declaration & Source within \leanname{FourColorAudit/} \\
+\midrule
+\ref{thm:drawing} & \leanname{FourColorAudit.planar_iff_baseline} & \leanname{StatementMatch.lean} \\
+\ref{thm:equiv} & \leanname{FourColorAudit.fourColor_iff_baseline} & \leanname{StatementMatch.lean} \\
+\ref{thm:conditional} & \leanname{FourColorAudit.fourColor_of_map} & \leanname{StatementMatch.lean} \\
+\ref{thm:fourcolor} & \leanname{FourColorAudit.fourColor_independent} & \leanname{EndpointAudit.lean} \\
+\bottomrule
+\end{tabularx}
+\caption{Article-to-source correspondence. The theorem manifest includes the baseline endpoints.}
+\end{table}
+
+\section{Certificate closure and validation}
+
+The archived Barish code uses 633 generated configuration certificate modules.
+The certificate proofs are checked by Lean. Their aggregate supplies the
+reducibility theorem used by the hypermap and finite-map results. The complete
+real-plane result uses compactness. The graph endpoint applies the geometric
+bridge to the complete map result, and Theorem~\ref{thm:fourcolor} adds the
+specification conversion. Figure~\ref{fig:flow} shows these stage-level dependencies.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/dependency-flow}
+\caption{Removable assumptions and the closed proof chain. The drawing equivalence
+uses geometric definitions and does not rely on the configuration certificates.}
+\label{fig:flow}
+\end{figure}
+
+The clean build audits each of the 633 certificate build messages. The second
+gate reads the private declaration objects to traverse types, values, and
+recursor metadata. The closed graph and map endpoints must actually reach
+the reducibility proof and all 633 certificate modules. The geometric
+equivalence and conditional bridge must have zero certificate modules in
+their respective closures.
+
+Lean's \texttt{\#print axioms} is paired with a theorem-only test that
+collects transitive axioms and rejects any outside
+\(\{\mathsf{propext},\mathsf{Classical.choice},\mathsf{Quot.sound}\}\).
+The two lists must agree, and a completed transcript must include every
+declared audit target in order. A separate Lake project exercises a positive
+example and the rejection of a missing declaration, a custom axiom, a
+placeholder proof, and a truncated transcript. The declaration-graph gate
+also compares reachable axiom leaves with the audited sets.
+
+\InputIfFileExists{.build/audit-observations.tex}{}{\paragraph{Verification record.}
+The original comparison, independent endpoint, and isolated controls were
+checked during development. The source archive and accompanying verification
+report record the clean-build results for a frozen release commit.}
+
+\section{Trust and reproducibility}
+
+Both the ordinary build and \leanname{leanchecker} use the pinned Lean kernel.
+Standard endpoint replay trusts the imports of each named module while
+rechecking its new declarations. The pinned command also offers a fresh-environment
+mode for one module. The verification report distinguishes any actual use of
+these modes from the scope of the source rebuild. Lake's sandboxed comparator
+requires Linux namespaces in the pinned version~\cite{lean}. Native Windows
+does not supply this sandbox. No result is claimed for that comparator.
+
+The release procedure records hashes of the frozen source, the included generator
+inputs, and the generated certificate sources. It builds project and vendored
+proof objects in a new source extraction. The dependency packages use the
+official pinned Mathlib cache. The Lean overlay, comparisons, and auditing
+tools are the new contributions. The coloring argument and configurations
+are inherited from the credited sources.
+
+{\emergencystretch=2em\relax
+\printbibliography}
+\end{document}

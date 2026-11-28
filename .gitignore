@@ -1,0 +1,8 @@
+/.dev/
+/.lake/
+/paper/.build/
+/upstream/fourcolor/.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean

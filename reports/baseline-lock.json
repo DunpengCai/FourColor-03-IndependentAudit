@@ -1,0 +1,3360 @@
+{
+  "repository": "https://github.com/DunpengCai/FourColorStudy",
+  "baseline_git_state": "Local main has no initial commit or remote; relevant inputs match public publication commit",
+  "baseline_commit": "aef0979891997ebd3be6a6b8de81eba5ae83a4e5",
+  "archive": "FourColorStudy-aef0979891997ebd3be6a6b8de81eba5ae83a4e5.zip",
+  "archive_sha256": "934BC6A19EBC72E80C860FF7E7ADC8AAF90A7C0122BFF75E06DB13813A9AB7F8",
+  "upstream_commit": "20fa34599f5189dd569d96dd22f306c94ab1c446",
+  "lean": "v4.35.0-rc2",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "baseline_files": [
+    {
+      "path": "FourColorStudy.lean",
+      "sha256": "38BAE281A882A70FF1B550ED94DB6DCFB4B10F182B5E917566FE36A09B67593C"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "B39105DD20A8EF544AA500ACE2C523DCE70D24612519551EAA17D21143F7B467"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "14B93B4621027EA0AF98AA2986CB446C802FED8D7DC05B68D28C69FFED137C2B"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "F4085F5F49CB07B752ED5B171651770205BBBB73EA5445F0E14DB04264E8506C"
+    },
+    {
+      "path": "FourColorStudy/Audit.lean",
+      "sha256": "6FEEB72170F592072991E412E1B0270DB4EC6DB8D29DEF678AA5C336AD91409E"
+    },
+    {
+      "path": "FourColorStudy/AuditCommands.lean",
+      "sha256": "F433FDA58E4CC1240B6A7934BD49AF64A6B0AA3197A235C3210726B35905FF87"
+    },
+    {
+      "path": "FourColorStudy/AuditConditional.lean",
+      "sha256": "46EAE1C812BDE5A80F8F8AF3A9B1DB3C91A56371F38CB24A436332791691D57F"
+    },
+    {
+      "path": "FourColorStudy/AuditGraph.lean",
+      "sha256": "57A285827A2ABC23B54AB81BB7CFB9B5F048272A4B1FA7710D18341E6AAC2BA2"
+    },
+    {
+      "path": "FourColorStudy/AuditGraphBridge.lean",
+      "sha256": "E707787EF1683221C6C9E62AB76CA42A3A1B6E5580A14AEFEBC412794514BCF5"
+    },
+    {
+      "path": "FourColorStudy/Final.lean",
+      "sha256": "A8E32D51F74ED70E38E55A01BC6F3DBAA410BEE2C55AE1B417F068E2F2F2E8B0"
+    },
+    {
+      "path": "FourColorStudy/GraphBridge.lean",
+      "sha256": "F250E511E96C893CFC011EA96559B5DC7AF81BAC7FF843D9BE8192BDA0E97986"
+    },
+    {
+      "path": "FourColorStudy/GraphFinal.lean",
+      "sha256": "8D0A2179ADE90CCBB7BB03BE1DFE624C6ECD99FAE1C51ACAD515B96C29F10610"
+    },
+    {
+      "path": "FourColorStudy/GraphRegions.lean",
+      "sha256": "5EF6169F55BD3AF6A2C5B0FE5D2D031D14CBB3814F0AA2F8547CE89F23FACBAC"
+    },
+    {
+      "path": "FourColorStudy/GraphSites.lean",
+      "sha256": "75A69FEDC5BE7308699191E245B5D15AC9788C66E806C3255CAD5EC043750233"
+    },
+    {
+      "path": "FourColorStudy/GraphTarget.lean",
+      "sha256": "C3084AB0502E5A4DA763CC6741B02669BF424484902D5B4E0DE408AC4F7EFF6F"
+    },
+    {
+      "path": "FourColorStudy/GraphVoronoi.lean",
+      "sha256": "57980178528E97D050C669543BE5153C93D07BCF18C9AC17643D742C80B9D3E8"
+    },
+    {
+      "path": "FourColorStudy/MapTarget.lean",
+      "sha256": "DF3AE944E9DE6167DB520A4E1AE721AC5709D49C49500AD1599C1AA885CBD310"
+    },
+    {
+      "path": "reports/probes/AuditProofComponents.lean",
+      "sha256": "F929B9D7519B74B2D534E9A996E2A69E97CB318FE9E85FEA18B4165E90CE2416"
+    },
+    {
+      "path": "upstream/fourcolor/Challenge.lean",
+      "sha256": "02A7E163754C9F6A553E0D4FB58354C0A6CEF2F9E29DF6D8D16A93EA17E7AE0D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor.lean",
+      "sha256": "8A4489C762B8711067ED3FC22CAAEA2BE179768F3121218810A8931BE1730B61"
+    },
+    {
+      "path": "upstream/fourcolor/lake-manifest.json",
+      "sha256": "9B07B5F3471540CE507D93D41C819C76DD72F0DEEBBA47F4D0DC4C5A2F755831"
+    },
+    {
+      "path": "upstream/fourcolor/lakefile.toml",
+      "sha256": "FC59437F773AC491E65B2EC830507F0F7D0C734013C5CE0CEA1B240727EADF76"
+    },
+    {
+      "path": "upstream/fourcolor/lean-toolchain",
+      "sha256": "F4085F5F49CB07B752ED5B171651770205BBBB73EA5445F0E14DB04264E8506C"
+    },
+    {
+      "path": "upstream/fourcolor/Solution.lean",
+      "sha256": "8F063E11DE8BDAA939BCE79982E3FAA7AE8438DCD092AC97C3E888495FADAD08"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Approx.lean",
+      "sha256": "311D1A5CCAEBBB31804C2FDB55C309F6F92276BBC0F33CB6D0E78B5E308FA4D0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Birkhoff.lean",
+      "sha256": "969C44858AEEC912CF8BCB4A29B8D6D729C89E3E0949381AEC2FAE864EE591F3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfColor.lean",
+      "sha256": "D5A9E9F7023A7536586252C5898488D603AD2F5A5D33570549A4127168C664B4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract.lean",
+      "sha256": "881558501A90D47CB7910BBE94A2BFA5DC05A7786CF787A5706DBDEE11B7065F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap.lean",
+      "sha256": "0B57B30117DB84117E54FECDF56EF9BC593EF780E2A50E9E4398C78F89FD3E79"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfQuiz.lean",
+      "sha256": "BF4511742F1AA7FE38698BBECB52C3D60698F04312650668AA49656E78828925"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfReducible.lean",
+      "sha256": "CA09AEFC1002A107477F136FF19E0B9AD153A14665EC2D209EEA34BB655D61D3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Chromogram.lean",
+      "sha256": "F3FE7F5A1BAA7E104FD678669E2256FD47820C3118C8C18904819974440946C3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Color.lean",
+      "sha256": "C2239E1CDFCBAA3994FE0D00B62AD251E49C4BB70B5D22EE2C8D6D1FE07458C8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Coloring.lean",
+      "sha256": "FFC6983D1A7EA58E6F0D81BF6BE42B1B0AB007AEEE5C8ED436748FAE6E0C04FF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Combinatorial4ct.lean",
+      "sha256": "95DAF14E33CB402D3DB089A494D6123CF838B238BCFCE39B187D159BAA12EA08"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Configurations.lean",
+      "sha256": "F5AC22B21DA74EA078CAEFB1B9287B74CB2AC2773588BB621BD5313400E2BF1A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Contract.lean",
+      "sha256": "36A9543860A36BC4B592D8DEB6FE03650C888C9EFB3D086AD502BD04C9875F18"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Cube.lean",
+      "sha256": "A8929793CD852878857EF3CB5D38056B339EE25C7AF9203A9D176E3F071D3E52"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Discharge.lean",
+      "sha256": "144409E35459239D514AF43F5365271D0BC100203EB3E3A948D6A39511CA1A95"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Discretize.lean",
+      "sha256": "F288A3B815FB5085D00B96A870C0186799A03D13147E82FE069DA27F7CFC0220"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Dyck.lean",
+      "sha256": "E42BC27B6BE46BBDC1A74B4C370A4EAD685D6EC5D1425B4A654B312CCCAF4554"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed.lean",
+      "sha256": "2495E769F2543450776B9FAF7707EA4E352474E5A84A12400FCA122363BDBDD3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine.lean",
+      "sha256": "ED2516635B3FFE5A99FFD218CBE8C3D4127371CE3A7D2BB04EB426EB34FA66FA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Examples.lean",
+      "sha256": "70E7490F1484C6B7F847A5D937D666D6E6A770E0B175BAC9D893CF29A8085485"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast.lean",
+      "sha256": "0C5DB56467E664E0B84A3951B84426DAE1584F2D5C8CF19A54225CEB8B70CA97"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/FinGraph.lean",
+      "sha256": "0E6BEC6906B047ACF704D9F1AF61C647B5C931F847968A6DCC845619223EDE4E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Finitize.lean",
+      "sha256": "E33CD43BDF1A7BA344DF5F3587C3B122C4D80ED7BA159D7E3CB27E461562B80B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/FourColorThm.lean",
+      "sha256": "189C69E81487EBE4EB2F9F7F355D4D6FCD385968A3381868540551F248556D37"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Geometry.lean",
+      "sha256": "E473816C844E8730F9A47008947DA99C0733A3337584D7890667D9693157137D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Grid.lean",
+      "sha256": "3FE438A745F8A6A1164D00B732FFB1FEB294B910E87B48453503205B2AEA4A99"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/GridMap.lean",
+      "sha256": "B2AC4995875F5047BE789492313F8EFDFBA2DB60EB47036B2AD9808025443797"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Hubcap.lean",
+      "sha256": "1E06A19A56854C81AD07A6BCF67C00EB239033E3E8B1D74178401ABE2FD547B8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Hypermap.lean",
+      "sha256": "D29645D56CF8780893BE37EEB63164B28DD6C046C85DA25D2ED47BD90072F173"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Jordan.lean",
+      "sha256": "3D0389A66425BE2BCAD2095F136EE32505D053828C7C113722F6A8849EE0731D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Kempe.lean",
+      "sha256": "A31F64C66464437DCA4CE7433102E3F08CE9F65E3453C0F3A44171A4C2D34C59"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Matte.lean",
+      "sha256": "A939E469FCCF56801A6728AD8667816BD830130E138700CF53DDC8078904BA2F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part.lean",
+      "sha256": "74121845991FA5EA5F9E4514180727AF122635337F42ECBAB8D69C6023662C53"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Patch.lean",
+      "sha256": "2C59CAE9A7196374DB76D7779D9BBABF88C0DE05A6A6FFD30484F504BC1DCA9F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present.lean",
+      "sha256": "0017F475AC4D0DA07B8DFCD97AFC6A2D04E3E6885814F59C8DE79DFBB689B96E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Quiz.lean",
+      "sha256": "F06E257CD81B4F636263EC466C4355D7C7F900E254ECDD1A2D7BADCB1B90504F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData.lean",
+      "sha256": "E4B9C3A9EA5E9390E6B26FB4A8653E8103D8EBA077862F17AE3CAF69B18B5489"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizTree.lean",
+      "sha256": "4CE62418ED6A5A2158584780D56DFCB516902371AE3B9569D4919853E68D4483"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/RealPlane.lean",
+      "sha256": "8A8DA0ACDF1DA0173E20BAC2AA1108E27B57D39317C8900B17088727E1FF7B4A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/RedPart.lean",
+      "sha256": "2AB320EB068BDF1E121DB32FA7A539F94753209A5C63001445E163873481A97F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility.lean",
+      "sha256": "F06F385402590D7A6CC8FE05FF629C28D47149E7BD7B4C0846DB0535511A8B40"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Revsnip.lean",
+      "sha256": "70DC41C56801435D6622BEF3CE8976C625DE747993F5DC7DD238DFF30C1B9C1D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Seq.lean",
+      "sha256": "A3CAB159A0A8A77D2A801470C09749E5B9844837E9DFA9E5813935F83DAF6665"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Sew.lean",
+      "sha256": "18DE37B5DC321A0608CCF4422729D00C8F2D42BB548789301541D50716FFF2C2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Snip.lean",
+      "sha256": "BEFC7DE308EC2E4545762B737155EABF7FAB9ABB1572758173B5F2DB6851C783"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Unavoidability.lean",
+      "sha256": "DE54871B650C389213C2472D3DEA21F429692327E7B1E068C04C680B53B9F1FB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup.lean",
+      "sha256": "39E1C015D986169B73160794E56B57941BA60E6669F65BDE4611D45DF4509954"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Birkhoff/Check.lean",
+      "sha256": "808EDE5676BED94FA14F1C8B0EAB45EFF9B4640EC6D0ADFD45ADFAD2E736843E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Birkhoff/Spoke.lean",
+      "sha256": "29DBD37E63BB62B1EF11F52F75689983CC1A6BF7925BA0F4FEE7308FD9F2BAFA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Birkhoff/Valid.lean",
+      "sha256": "655E39A84D09A1D2B8A9126E30EE505C4FA0083A0DFCE7A54921C5DD8F5D92E9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Band.lean",
+      "sha256": "D5CD22771DD7EE312BEA2B3786ED248E74CC23198C202FF46798613F41BEA946"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Correct.lean",
+      "sha256": "193B712C45AF41FC6F91BDA6CF17CE197CAA12AD6934F7093395CC4E4BC1E52C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Enum.lean",
+      "sha256": "8552BC0D6602489D4DA77F01CB3EA6FE497E46F89021044301491450356E847B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Ext.lean",
+      "sha256": "252E7C5B8AB636E1E5314E297FC0369B2E9272484CA7982D74AC8CABCD01F0F0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Prog.lean",
+      "sha256": "4901D7F79BB345A8389248D11F8DB6D327ACB99DE0DD915C9F0700E2B02F9208"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Sparse.lean",
+      "sha256": "05FA62C25A3F117913DB6D2B9AE2846AE0F6E9D7D563A3BD800B1AA12C6BA259"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfContract/Spec.lean",
+      "sha256": "15751F5520C8B213611418B386FB0AE60D8548D99B3C0B7A41A0534D55968B7C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/CompExt.lean",
+      "sha256": "DAD9DE874897A936B53EE4119DCD5D027EDFBB3D7F8FAFD5DEC579D7E86C5CE1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/ExtA.lean",
+      "sha256": "63183CBA6C11452CC70E2B6FA21B1949EBAE51685218A87E3FC46C1C3EA585F6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/ExtUN.lean",
+      "sha256": "9D460266040C71A8612DE41FC8C4BF1AF84E5A1C5DFB82C871515F1677ADEBCB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/Map.lean",
+      "sha256": "CD0825BE2D3752519FC883185D613A46A3C2E7495999B52C992C23C4F08FC5D2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/Prog.lean",
+      "sha256": "B2AC9E133E147EBDB4B7B72F5D58E5EDC85DE5DD3F53D0DF1F1280AE3EA59673"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/CfMap/Ring.lean",
+      "sha256": "61F0EFB372AFA2CCAE0E0AE69E63013135CEF860BE5F86223C09FD20AFD7F4A5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Basic.lean",
+      "sha256": "D865028D31D32DDAE4C8AF8DA39BDA87D7CCA123BF54F6A91BA52579D2C8950F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Contract.lean",
+      "sha256": "2013BE101C3890441A8314EF3D6D8FF6A10DC9B58337CFBCA4ADCAADB312D848"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Disk.lean",
+      "sha256": "510F121C4F0EAEEF53581D0C5AAAC81B0AE71B5EAD67775DA6E996A0165C2DEF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Embedding.lean",
+      "sha256": "15BC1FFD85B88BFAE0C5D3549C5B2A582EA24C68E24ACD6C0FD535FE86B3A2E1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Full.lean",
+      "sha256": "A190FBC05CF0C07D11F3FC815B31BC9A614362854527D8F5BC712E6AD1087EA8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Functor.lean",
+      "sha256": "3B1F1F6C5FB0B8EBA334738A4CC1F8EB59CBB80E468BA338E3D33634C93EFC36"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/HomRing.lean",
+      "sha256": "25AD75C4E068861F97C6DF341F5B48A86C29AFD10F7CF6AB6170EC9E833E9729"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Perimeter.lean",
+      "sha256": "B6F51D265BC2462559C4BC360F7B3914722603569C936FCE643ACF3D42D51D23"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Embed/Rem.lean",
+      "sha256": "C9A58054B2D36C5600CA42A5ECF0EF280108EF36B73458D8F5A279ECB2C5915E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Birkhoff.lean",
+      "sha256": "C1A43BB7F4FF3AE03356252317A231F5EEC8597F0DE9139E8297EBC0B23A92A1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Bits.lean",
+      "sha256": "C4E28D41D6009227E62E9BB37E4DD43967923670FFEB96BF459ED1873A9834BA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Check.lean",
+      "sha256": "0E20C73F14AD545DCEB88D67EC0BA5D53AB4CA3FE8384203BFCECC35E7AB0111"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/CheckChunk.lean",
+      "sha256": "2F2310548647FD2C8CF4D37EAF288CF700A0B74810EF296CED706B10C0AF7D20"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Chunk.lean",
+      "sha256": "710C4CD1C9860C0E2879A17DB304098F6D514EF14112A914C0D70F800BFB56B8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/ColorDP.lean",
+      "sha256": "4AF4917A2E7556F40C783BEBA46AA2AC3EA66547EF967A0522DAE774D709E5D0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/DPChunk.lean",
+      "sha256": "ED1C92F09D2689E719C1139B1BFDC9028CC23E3A1277949F4EFAF0AC18EDE791"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Gen.lean",
+      "sha256": "B1716586D501DECC48187474139DBE6FD22A4852E25BFE88ED093289B820BF51"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/KempeChunk.lean",
+      "sha256": "C348DCB03E9CD8873582E04550620A85C5478596B5B18839BC1580D65122BCA4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/KempeStep.lean",
+      "sha256": "1FA2E47AC07AF579FC58468370B0F27D8DE1AE204C7CB3E7BFDCAD1E98CCA00E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Layout.lean",
+      "sha256": "D18B9814DF60196553195EDEED4C58D6FA5212D1ACBDE390DFC21A5F1237CC64"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Matching.lean",
+      "sha256": "F3F5964C9BC61D87477A5B00A4C28D0282500FA140F5C82DFCF1256C80844425"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/NetSplit.lean",
+      "sha256": "B316220037EC1E3AB79D7A38BA897DA50E58A15086D0D71D43053648C8C9844B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Network.lean",
+      "sha256": "896A2B2744DDD61F53A15A8C09DB0A4D4DE8A516938B31B82D2CCBDEEE011EFE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Reducible.lean",
+      "sha256": "27FB504D8A3C82AC426AFBFAE9438CD1F1EAB06610629403FF6AE95EE7F0831F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Round.lean",
+      "sha256": "4559CCB182B16F466A62A5B41EA25C7D9E11F1AC898808D0430F969EB718AFD3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/SetLevel.lean",
+      "sha256": "B949BD3EB1C816B4995E7A2F53815C0F7A73C58683A84681D35D483CA7668C36"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/Succ.lean",
+      "sha256": "79E6992B9D21C0FAE96CAAC3311F72BF03FD3EDF36DFFC627A00FD88821730A9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Engine/SuccSpec.lean",
+      "sha256": "5119467B0C649CB8EE27BCBD0A87CB967D3CBAE044D74BE58D8B1BC832423BAD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/Hubcap.lean",
+      "sha256": "F29043B88860FA4A9104E7CF7F3223C6987897CC76B1D4CAAB161CA46260F59A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/Part.lean",
+      "sha256": "81A5702A36FCD61D77FB230B5561EF769C949DFA637573F683D418BFCC0C9590"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/Prune.lean",
+      "sha256": "2760ADC4B681DCB251D2ACF66E4091274B1B3A8734B4BF82558DE34499DC43A1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/PruneGen.lean",
+      "sha256": "381E9EA8D14BF766ECC73872C290A95219535147C36D93436285A6A447448ED8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/RedPart.lean",
+      "sha256": "02A58DA1F4725FB99B6CF4CED57D170FB6705134B82F4120AA690CE36673FB15"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Fast/Sound.lean",
+      "sha256": "3AD5DBA3928024B6A5AB7564786DB38FE9D72CD1B56DEEB8B4080F72D299D9D6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Jordan/EulerTree.lean",
+      "sha256": "932EF83BF16CE3B91051E134F1A87AEFEAB4D3FF66D76952E50A6DBFFC14EBA4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Jordan/EvenGenus.lean",
+      "sha256": "393F28CC365E432332C513C38B287EFD213AAFD0A30FF1C97E7F06296B3102DA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Jordan/PlanarJordan.lean",
+      "sha256": "DD0FCE0F16387D038726602CA4F5DECA2071581611B33BAAB17DEAB5DFA6BE45"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part/Basic.lean",
+      "sha256": "A64298FC8CA7427AFE51FEEE00540BEBF994C187B175A053B9FD6249EB574726"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part/Converse.lean",
+      "sha256": "4F07F3A81CB399343995B620A57F82F50399C232FCDA0D77B766A9CD41976FA3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part/Fit.lean",
+      "sha256": "6282C8FB0E18C42C0C3B71D1CC369D9BBF81780014D937BECFC1EBD426EB0F0B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part/Mirror.lean",
+      "sha256": "23C9CFFDAE6E22DD0ADA17ADDA4D89927768786E759245C3898573FE00C12AAB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Part/Split.lean",
+      "sha256": "AEB370F65783A1E20FCBF922A760E754BFEAE0AC31237C123DFCF0025765449F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/Basic.lean",
+      "sha256": "50CBF4A264F86BDC7C935D0EAFEDDEE2598C2FCAF07757A43971BCA0D2BBF9ED"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/Tree.lean",
+      "sha256": "7D898B94570C57CC0BD3589A35974DA7C198FEB20F2A43D7D8A8D954D95A84FC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P10/C00.lean",
+      "sha256": "ECD88F899D5D8CD362B51B91C486D010B90974AF4A88590BFFC4FDED61C9ACA9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P10/C01.lean",
+      "sha256": "7182AAEC5BDD19BBDF02D8B42FFF8D34F7F0630CB983554633776C60301FFA22"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P10/C02.lean",
+      "sha256": "B9233DDE99DD554AAFDB9A82734CF561CF2156102A8C2C6A6E9AF9C0D8F17D6D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P10/Exclude.lean",
+      "sha256": "3A228A4F384144C9FC73A79B20F872C418635AD5FAD92E31FF419FD7687DED03"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P10/Rules.lean",
+      "sha256": "747B1904EDDE89B42ABC6B3807A5522E6AC7313867E657F9F554DF64D8958118"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P11/Exclude.lean",
+      "sha256": "EE3F916ECA8B7937876202ADDB4E393CAEC1F85A1B5FA744536201B6DA9223C9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P11/Rules.lean",
+      "sha256": "EC638EE3EF28D998ADBC9AD09BBE4A90D1ACEBBF621FD76E99964B205D49EB54"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P5/Exclude.lean",
+      "sha256": "3B8BF481C6C9EC170EBC6F4EC92FEF7368148CB6AAD37C4980190BEBB685AD28"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P6/Exclude.lean",
+      "sha256": "3BC4676EB4D858AAD9AED841F1EA3746EE5003A4C307C24948820248507FDC1A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P6/Rules.lean",
+      "sha256": "43C998D5D9F5E189FE2D3E18D0D6AE8BA911842DFA99E62D9C4F2F76651D1C82"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C00.lean",
+      "sha256": "A68E4E8FEB4FC0CABF80A3E4C1E2907C208F1877E8D8818FE2AEEE703F95D957"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C01.lean",
+      "sha256": "A054F40A09DA4EDC9FAAD4E77056756398DD9C884B97A51C786E1279BB06CD57"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C02.lean",
+      "sha256": "35669FA2055A4AC2D7879FAB6F2F309AA5A6078C43DD29C9F99ABA7F6C995293"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C03.lean",
+      "sha256": "0290CCF098BC59C4D428119F389A8B8011D32BB9AD4B69F789BDDF51C7E0D82D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C04.lean",
+      "sha256": "7C68C882943633C8AF4B0B6E6080DAAA3EE6C45B09BF491C7E7D42E6829AF398"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C05.lean",
+      "sha256": "46176B0C3A5D02E3E2117DAA4B5C17E5CB3EAA66D5E1BC4656FEE94822D95FDB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/C06.lean",
+      "sha256": "B378B54A4EC066CC0120237143C8901D1E965ED839BB372BF302080B7A063523"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/Exclude.lean",
+      "sha256": "E25351506FAB0AE41F5216B6DF0E0B5595865A40176D6EE8E9541CCCA170E9CF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P7/Rules.lean",
+      "sha256": "97293C1DE9631C5158927F306727D0E440741E4297A5760C7492AEC6DDBD4448"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C00.lean",
+      "sha256": "FA364A4F51CDA0ACBF259337D351B1F25420D632BC7DDB2A321816B7C9AD6B7A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C01.lean",
+      "sha256": "F54727F0E095D36529FF285C4667D3A083360FAFEEEDAC450E2194D050202279"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C02.lean",
+      "sha256": "07C6C96FABDF13769C3BA31E61BF1E5D8C8B7A0C67A3381473FB342AC03A2DE6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C03.lean",
+      "sha256": "3DC07E777D34643A8A190EE44BBEFBA2DA2659451F094F6D59281D394D06659E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C04.lean",
+      "sha256": "0C4EF00EB69D39D17601C7DBEB05E728FABAE4FF281E986871CA8A3BDF246E54"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C05.lean",
+      "sha256": "9949F7000B21E49DFEE3819C56DF646F46B7BB8FF5BF3D31E099B006E09B316B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C06.lean",
+      "sha256": "2FC33B6308DEB56EE045ACFCE54CF1C259F6B5B5B9E868E08A9B36D68AA331CD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C07.lean",
+      "sha256": "95CA63E184FD4AEA9CA862B2BAA98C385F6B79AAC863B7B26DA2A71CCAA8430D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C08.lean",
+      "sha256": "2CF7BAB592A31685EB298F96F514931A4006C78BFA221523583B4CF5814780EC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C09.lean",
+      "sha256": "818285F0C7C750C809748625A8A6F4CF619E1D7B0459958483D05FB6A291F6DB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/C10.lean",
+      "sha256": "F97DE922D4AC9222084C735D28D6CD3B23E42FBAB9B1FC3AF9F31F811D154EB1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/Exclude.lean",
+      "sha256": "809408842926E1C61544B7C1878143CD376C43D277A9A51CEF028BA5EE02F22B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P8/Rules.lean",
+      "sha256": "7A0404C038936DD1F2DDD0397867848D691645D8E1678008F858BABD0408A232"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C00.lean",
+      "sha256": "11678B16EC8FD90715DBA0B8E1CCF5E7B29CBF1275187598EA5A6CC0C50AD9BC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C01.lean",
+      "sha256": "EA110148D3F99588B05DCA7D518E90DADA33D95B0B0025CA1BFF922A02D695AB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C02.lean",
+      "sha256": "9964CA3116BB1F832181C630D35B84D7908022BBA8B23C6D74EDC4678373BF9D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C03.lean",
+      "sha256": "3326AFBA3C8CE3D6F6EAC2CFA5874718097DC8BF10F212742814D94D6D487758"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C04.lean",
+      "sha256": "2DE832CF24DEEABE89B0C7889C50B7718221ED5F64DD464B64C718414C62F83C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C05.lean",
+      "sha256": "1B5BAD9FF1DA742BD6EF9C7D83478F9B8E5E3FA2434654A3B7D02D8F1599A78E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C06.lean",
+      "sha256": "9FDCC086CA35C5086F30BD93CC6C2991158C96E855CDA522DF657C7B1ABD9433"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C07.lean",
+      "sha256": "92F88ED0425A226577EA4FAF095A31583D2FEF0C508914107C30D246C36C05ED"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/C08.lean",
+      "sha256": "32309D7DAFDF75A0D9E3D19247FEA78ACA62A4CB2EAEFC4EA4FC1D770BAC9B7A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/Exclude.lean",
+      "sha256": "36034D60217ED19FFCDD163EEAFB9092512DB40F2F6DE7BEFB2D59E729990E11"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Present/P9/Rules.lean",
+      "sha256": "B860E5A7E297286991002B61C57673692D05F164413474CB5C03EEB765F78413"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Basic.lean",
+      "sha256": "9000D776394EE6787FA8492A43BEA7F3E248B57B2995791FDF75A0697772067D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Forks.lean",
+      "sha256": "B49733A86F7E99BDBBA0485CEC8308D8CD3FBBA3FEF5473E3C52A9FF552C7802"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Lit.lean",
+      "sha256": "DE0798D643960B03DACED57BC130EFB2C2FB7CD9A92682F4C2CE8BE4E6502B9D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Quizzes1.lean",
+      "sha256": "1C0E0AA0CDFF20FDB1DAE6E67BED5C8BDDF08A91C5199F1068F77E7B87393209"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Quizzes2.lean",
+      "sha256": "A62C6C419DB8E4B7FB882A913084627D51396294CB1A7CBDFCCA644B356AD59B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Quizzes3.lean",
+      "sha256": "62F870B80C9357CEEC3DF45AD5AC76137D27EE6878D2908AC78BD2BDD36C8011"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Quizzes4.lean",
+      "sha256": "4E4910355BFA54EA09EE86FBEF2B505C7D7E4BF0EFB89CD3D3A8BAB2C75895C1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/QuizData/Tree.lean",
+      "sha256": "9091F64B361EFD2D2BF529DA0EFB1CCD194409D64574FCAE995CE68F671CA18E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/RedPart/Pop.lean",
+      "sha256": "B9FCCAF9C1D2C557F79AF368AAE19C47C80CD55C5F4EA39BAFA7D36BCD5A38E2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/RedPart/Search.lean",
+      "sha256": "0B7055CE3AD45357E46F14BAA3385C8B7268CA6AC6226974DA8C98D1D500F9C5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/RedPart/Zipper.lean",
+      "sha256": "CDE2F1432A9CE24F11CDADD9095C6977DA3E0ED2F31400E231289EE6EA51939F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf001.lean",
+      "sha256": "ECCF99BB321C22EFBD9677922A8B156BE0B5CD44F13EC3AC97D0DD01E1046D99"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf002.lean",
+      "sha256": "56F1084D370C46838ACC4AD61A6B8A4800725CE390FC5942A1746BD45B74588C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf003.lean",
+      "sha256": "80028E8F01C275674C57CBBE2E24AD602A457F0C972C4AA983ACA7A53B889082"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf004.lean",
+      "sha256": "E3248AFFE3DB2FD2F191067CA935D899E34DB5735C16B41E179945ECF80F5D2D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf005.lean",
+      "sha256": "DBB5E843900C55A2F1BAFD70D874EC62E08B65530F50DA2370CDC40C4DF1AECB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf006.lean",
+      "sha256": "A8421C1EE43B4EF5B2CDE278BACF46BA096962365D25430A020C67A470B34F86"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf007.lean",
+      "sha256": "1C8FD3F03D0133CA437538D07248A99F0C33462D99A993A071BBABAC14DCF545"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf008.lean",
+      "sha256": "DDA52B84A49F55E8E6E65B6A3847CF0B4D3EB88B41D9A955B658F07B0DAFC886"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf009.lean",
+      "sha256": "15ECE2A5A0DD34894975330F83B72A80B5B88795C67444BB281E8485975B9996"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf010.lean",
+      "sha256": "2A258C7DAB3C86B6C12173F29DEA7EB50FAA27B5CD710BC8FAD6911F0618F85F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf011.lean",
+      "sha256": "E66D08F219041A7339F917F75722453647DA390D801CF27B0D9CDD763B3203CA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf012.lean",
+      "sha256": "D3AA53410A2D79C9EAED132F5A174C2D98D67CF70ED936E749573B6B2A0EA774"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf013.lean",
+      "sha256": "1D09E0E36D4ACCDDB86B8233CBE10A42D904B5AA9C5EB63BF753D9B0FF857E65"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf014.lean",
+      "sha256": "FD660E52E15C58FD91B006CA3895E4F27A7BF6F49A3BF88331A19EFF3D3B429E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf015.lean",
+      "sha256": "78BE8E9767060F2454C33D72915E2FB860B92FFD13261EA68BFC59EC9E50BDEB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf016.lean",
+      "sha256": "DBA0483B395C09B891862E16D33FA3684C1EC8255C9686C73A2D9036D1D1A15E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf017.lean",
+      "sha256": "8ACAC92FF8241F8F87AC836A8E5E2B27C7429C08D39FD533DD5CDB41312EB11A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf018.lean",
+      "sha256": "D8AF1AE6FB458CE6628BE5D1101358DEB84930090109125691F4C01263A8C2EA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf019.lean",
+      "sha256": "DE35C132F5090FAD5C40958460D0AEF59B9C8B49C641495183EDE6B43B58F49E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf020.lean",
+      "sha256": "F63541A22670A37198BCB76D9D815832E0CFBFDD1156DB6546ECEA1CD8E00C70"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf021.lean",
+      "sha256": "906E7623612B6BF1E4F2CB479D301689B2666035CED4410BA794D9D39F481503"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf022.lean",
+      "sha256": "817BB8375C13E4B989460FA78D89A364B069F25A9E343C724408ACD964068DF1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf023.lean",
+      "sha256": "BE705A2DA2D4C1D870B1F38F32862EE44996D36930859DEE18CAE5A8FE23A893"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf024.lean",
+      "sha256": "EC80B9E3BAE9C01EB25B4C253BA98EAA2C8BBFBE20670D8A08E8497BD7DD2CF7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf025.lean",
+      "sha256": "B5A1AE148B1992800435119E23286F93FF2E81B3926FD5144ECC300255F2BDE0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf026.lean",
+      "sha256": "4919F5175FCF63E280AA6DB6309EDA0558302E261345839A1062AC18024FBA98"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf027.lean",
+      "sha256": "EA8DF72033308F40444B2E6901769DC7E5C6B1D8AC3A75E94DD6C52D678B85DF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf028.lean",
+      "sha256": "C423D14CF12121E3D966EED5C4B629159CA65B4C7D7D27634E49AEFA7B76096E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf029.lean",
+      "sha256": "B4696C19F93677470E5B29C4FADB201AF15020631BEE1C972826A475A4CB75C5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf030.lean",
+      "sha256": "C0BB64511CE7CC138D25B2FFEB840216ADAA025ED6B23456257AC938D8BFE40B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf031.lean",
+      "sha256": "09674FD97FE8CE350F218C7D0D397FB0B199EC513C0EBFDA01D994BDB608418E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf032.lean",
+      "sha256": "2086E1D97D43D36C2AB52D4FAFBAD542C2B1B856CAAD4FFAC7DA29D3EC14061D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf033.lean",
+      "sha256": "868AD20DAC0804C116611CF55C2F81966475F9934797D595A5AD3531C3A9AE9B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf034.lean",
+      "sha256": "58AF589547642614FF843A9A647336691FC58C011B75DF75874BD0CFC933F7D9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf035.lean",
+      "sha256": "A10B2F39BF5A49153EA575D6D56491F929517B0B42C33C3F949E97138381A9FF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf036.lean",
+      "sha256": "47B5E678B1DABF00B41BF1F0E26C5A8E82EAA34BF4B04A8D2FA5DD5E279958B6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf037.lean",
+      "sha256": "229511D4F25C67BEDAAD96C3EAF1A35FA5037A253260027D51E606BE47DF14F8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf038.lean",
+      "sha256": "F9C6F150FC343C5C9F678089F8ADA68D8D31A9EE03F65D50ED211BE36140E402"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf039.lean",
+      "sha256": "397BA96E4CC6A88F1122262BA8FC5C7865FDF7F5FA46CC1D40F058C7C6C6FD00"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf040.lean",
+      "sha256": "095DDFADB9D6C56149CDC31A2623833CA1FD8E1FE83765F3649D1F9BED29F81B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf041.lean",
+      "sha256": "CEDA4B458A4FA8BF1AA7F7727756121FF778DC810F2F8673D43BEC74F3C61E0F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf042.lean",
+      "sha256": "0677DC71193625613E398EF5BAC7D500B1273007F53F944A6C3D9F5F3DA35C11"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf043.lean",
+      "sha256": "E9CE7E219A1E0F726F70D0629314CB63C9044292527ACEE9A1E49B1A01043597"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf044.lean",
+      "sha256": "69927456029F0D107113F8AD824A7C4056EBF3098B84E81840634D723D6AB541"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf045.lean",
+      "sha256": "8FFCDD6486D41721D27C018FD640C7574A57D823F87132E4EAEFB53F209FBBA2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf046.lean",
+      "sha256": "931CE2DA05015FD7E4DFA8BC96100A5052BBC37E7635FA429A1863165E738341"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf047.lean",
+      "sha256": "D8BB9AA35CB57C30C5CE4F86FE1E3A7F50FD0E5097B6383F752263C0E3934F21"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf048.lean",
+      "sha256": "C112E7A97647E0A35AF63D289AA2E9C5B2202CA758E0CC69F426FFF6FB8BD4A3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf049.lean",
+      "sha256": "BFBACA4B68744532EAEEA5B5623FB16C996C7C2EEE914A6C977188E97B2FBE56"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf050.lean",
+      "sha256": "A24C329C1200735BD913EE73C3D4A27803D73F99C03556CA830672275925C87F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf051.lean",
+      "sha256": "A02721D24117E697380F9AA1F947E5DAC0BC864906B4C27B9805697BB9C13214"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf052.lean",
+      "sha256": "7B22BE0AB7DBB6FD865FB83046FEA2E978941625DF8CE2C1C1B3E9E4FCDF627B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf053.lean",
+      "sha256": "5D282636C2E64C70B859E1F860A5D14D043168A9CB35D398486D7C77C0A8E18E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf054.lean",
+      "sha256": "34D6866144B01F59032AA16C9668FDA330EAA28D71B5A1ACECB40DD7EBBFE36E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf055.lean",
+      "sha256": "903C1F6B16DE466297076D9AEA1DBF713585DA3C70B9677200757A702C5A9398"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf056.lean",
+      "sha256": "003B9470D3D5BEB48D399949D58411521A8E42FF71AE374DB1C9EC1C80094D0A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf057.lean",
+      "sha256": "51607A6E64566CB239F49019ABEA55C6209B058DFD2413CC078E06A9B592BF0B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf058.lean",
+      "sha256": "1CF6C5483D74F1FC491969277B47B11A3EEC35B50AB843413343B140FC4B3DBD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf059.lean",
+      "sha256": "CAB5EAF1F417CCE29EB6D3DD30F3F92934E5B5D12F8DA1DFA2429EEC3E084D87"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf060.lean",
+      "sha256": "03A918875ACB82D037F3A7E70B4C6354D5475B1111F3F85A68A5862B22BF89E4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf061.lean",
+      "sha256": "4C0276E99586BDEF7B0D7966566432B85CEE77B67DEB57D9B34EF85FF7E8FB34"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf062.lean",
+      "sha256": "2A103A7CBE0154CDCCE706344CAB9970E4F7258CB599D40CCCDF51D6E897C83A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf063.lean",
+      "sha256": "190D24F63FE70DB0A21580D0FEF24FDABE670CCEAFCC67E7591E7E47D2ECF0A0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf064.lean",
+      "sha256": "37D772591D0CC9BF747E4E304273DD3461A296536F8076F9EB11DA0A251645B3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf065.lean",
+      "sha256": "7436A3D0EC56ED1C65AFCA5EA8CD8EE5CE2D6FD6A75E2A57750CEF61C772031B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf066.lean",
+      "sha256": "A11A95BAD10A7AFDE5C1953C163FA2D3FF5FC149E302FE2DDBBA00E2E11461E7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf067.lean",
+      "sha256": "E133326A90EF1232012B091F2499E3182FC7F76072F7F0519264478C6C53BB8F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf068.lean",
+      "sha256": "7B645A1FE5AEFA8125C7F5B9284217C6EE004A7BE9A44484BE544D79A762583B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf069.lean",
+      "sha256": "5E6DBE509F9A2CE56238B4C230BC20A89984925CA89FA4D00B1D57B52FD05787"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf070.lean",
+      "sha256": "DA96AE95BF9CA2A8C1E953B865B018E047576903747B25B2C8FA946F668138F7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf071.lean",
+      "sha256": "E98154A838A5B5D92E59E250A6E48F4F5D503EA6D12EB76663CD4F058B5BD136"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf072.lean",
+      "sha256": "23D8CB54B1600CB9722141D95EF641418DCD95985FBBA21F15914EA8A063EC69"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf073.lean",
+      "sha256": "AD456A52836069DE2E5681F03B35F9E97DDFC7E323EC1D4A81685E7B1BF97B8E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf074.lean",
+      "sha256": "C4E7D4D27BEE216F953A675C1FC4A7806F97BDA25783DEC3EBE8C32B956C09C3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf075.lean",
+      "sha256": "CCBE8A9C24AAAED6E4709B3D50077587F2E351180022A126FB06B9F39F977A27"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf076.lean",
+      "sha256": "404176CD9D8DD687191AD28AAD9D84A747F91B8DA5A8D0749DBA73ED15BFB345"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf077.lean",
+      "sha256": "484D82FD189450F9CDA644C0FA55A4BC8C7A0BA5F03796FC5AFBBA376AD9E396"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf078.lean",
+      "sha256": "D767C83E79A0BC7A0D3906ED66907BCE48DB94532BA50172C7031E3E691B81E9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf079.lean",
+      "sha256": "9A812D1B516D3FFFB16E5DF8EAD13BDBABE41838451DA8DABFACC54981540A38"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf080.lean",
+      "sha256": "43B50564B182AE628177BBC16A278B733954FF462DA53FB3FD4B8CD0C67FA376"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf081.lean",
+      "sha256": "2326602E0474A00C1A1A8F0B6875D7B5094D6538CBEC34DDB82200F9EB11A51E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf082.lean",
+      "sha256": "9A871FF396B145E54D32F4A52C5D59A08C3AFAF06EA8ABD837320C6A9038CA45"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf083.lean",
+      "sha256": "40B2E2E4394E46A63058EAB35834E335AC5E37C5A9F9118D386E3A25D4F88E92"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf084.lean",
+      "sha256": "E7D8A1DA7FE3E5EBCED80B676A93B2541C92855A0A089642B23D190BA2BEF340"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf085.lean",
+      "sha256": "36A412B4015C75DFF4CA8B9D3E73B8298159E94EA5B0E2E430E28D1D60886AD2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf086.lean",
+      "sha256": "9767A2967B704A96EA33DF467C8A36029E9ECE6583B231E3385CD8EB46223E43"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf087.lean",
+      "sha256": "91FF06A8185A8667800AA92C0224A3A46F8A34A18C08DA68EE80A2DDDD48BA66"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf088.lean",
+      "sha256": "44CF206C0AAEEA7E2C0757890E22BAB1A025560E5D6E2972F0896552C6FC857A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf089.lean",
+      "sha256": "FA8CD6386422E787A60C26E618F2883854FE82AD1C46481518F9103A5008BEF5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf090.lean",
+      "sha256": "76E21D78BA1AA9DB84067657B461B53CE56F0A01B19622094AD20B9F94F1465F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf091.lean",
+      "sha256": "A66B0E18A2161EC20491CA0B56FC6E076A27CF0383779C31C0256C197B459CD7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf092.lean",
+      "sha256": "359F2DF6E1EECFD2A379CA7A47CFDF9FD03BFE8984EF73202B416CC9F6342F1A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf093.lean",
+      "sha256": "90CB2AC62EEB86BF21FD61A7AC55317863BC0F33DADEF9A61A761219540F2AE4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf094.lean",
+      "sha256": "1BC7951B7B273D925F0B88BE8A40480BC6ED9D48A326495C16A073528821104D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf095.lean",
+      "sha256": "10EFFD46A3783BA752552A8F48575C9CDCF87D50B4C99B0075E59AFB610695BE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf096.lean",
+      "sha256": "4A07FC7355344C06DCB21001324D538993C6F0AD381F1D0AEAA298D577E6C4BE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf097.lean",
+      "sha256": "CE7E9EDAD53D0ACA4723DE47DF22A1D14FF890252360394E9491AC9E82FB1D07"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf098.lean",
+      "sha256": "C87CC2A79128F150D5537E68B2DE0780BA89FDFF805DA82143E038778BCA2504"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf099.lean",
+      "sha256": "8A14A747F35856A0A27224DFEDD5336FACF121D8E55588076F83704B3B0D881F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf100.lean",
+      "sha256": "8FBE0CCF3D19DC6834D14F531D7436FB2C253A149CF7126ED9102742E6886F9D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf101.lean",
+      "sha256": "A33DDF804D7A116DEA668E63AA4617BDBB9F953852830CF3B7C4EFB9E162E0B5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf102.lean",
+      "sha256": "45E205FCAE7EC1B6713FFD552B8E63C4A266ABD2061F535A33647787472CBC5A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf103.lean",
+      "sha256": "1E557757DE1D3E5E3CB1AAD4E70BB0477FA25FC6A06647A1A0E31FC7A01B2B52"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf104.lean",
+      "sha256": "029FCF94AD43C1F017C8C6A8546FA2DEFACD00A40866AA7A73ADC24EF598814B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf105.lean",
+      "sha256": "51689D7E80B77B72AAD94F2C41736911499F86B5CD1994C84967AB5E708CB434"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf106.lean",
+      "sha256": "10F276E87A1489B15CA066AF391CD07F73BC894456B07C161A36AC7BEE528B5B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf107.lean",
+      "sha256": "68FFEFA27D4973797CE9999EA690A0AE51F575C1B8AB2A0CCF2FE4376D3B02A4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf108.lean",
+      "sha256": "976AC23261B22030CF7E403C4F4816ADFBA97CCFB5ABE2A0CA609DDAF90DA4F5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf109.lean",
+      "sha256": "69D305C83443A539959C481313E86A9543698CD5E694CE10CBEBD81510E002FF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf110.lean",
+      "sha256": "A104D434E2377157C9CF62B1AAD4B6C5B040534C5FB395C9E4B5E23382949FEF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf111.lean",
+      "sha256": "CF9BB6287377691C56C8A24507324AE51074E8EB91D5519233BBC817F2B50E20"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf112.lean",
+      "sha256": "DEEBE55F8BCF937EDEDE1DAB3038BA074668251A2CB9C69BC0FCFCB1A38A4551"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf113.lean",
+      "sha256": "BB98E0D449509F1FD7454B54A8BF3055810F53156DC697FCA58FF3783ECA3D03"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf114.lean",
+      "sha256": "E0B01466278330F481E57852991D0E2A904AF6D96E8ABC7A5EBD6F6498558FDB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf115.lean",
+      "sha256": "47D414840008301B1459FD43F684D26A40DFD4D6F825A701717C24653322692C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf116.lean",
+      "sha256": "2560055273A5BA6D98C38D88334AF327A81829846C91E12F1CB4F9DAD39D4CD5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf117.lean",
+      "sha256": "4239C8C84E4ED0EAFFA38CB54E62ADDF03D18F8F29EF63EC54CE1290AC84C8A8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf118.lean",
+      "sha256": "904CE3EECCF21C2AA077203102740EB1E3EE8D6FBD5935994DDB854FBE2E083F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf119.lean",
+      "sha256": "53565955323246E23FB333F03F81413CC470696374C5C0E0DCE9AA03423FB805"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf120.lean",
+      "sha256": "281B8D31C9DA8CFC9C5262471AF7E551B3D20A985633109D4097D76B9BFEEED4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf121.lean",
+      "sha256": "4FAD828243291E217F5886464BA1179D7DE89286BF712F6A61E61A300A748FC4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf122.lean",
+      "sha256": "2A2CA5A779280AE5910807366A914962A9D49D9E163546DFDA2840311DD70D8D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf123.lean",
+      "sha256": "70C691FA66277376B99A83425333AE0857A1FD9D5D890E5AD91E0D1A1A7B1CB5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf124.lean",
+      "sha256": "59CE249D8323C0BEF9693B68EC31696EBB1853A75F8B09C16EA38046E56396CB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf125.lean",
+      "sha256": "7A362212491AD1E9F546E19889C9E1CE0864659D3E44BA87FCC49EF7FD961FA7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf126.lean",
+      "sha256": "A4D1B92689DCBE01D3CD8C55E5EB8A37737524447E8FE9C555757A965AAB5381"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf127.lean",
+      "sha256": "B48159D64570BEF584FE0A13E6E3344DEB309B753BDFAD72A09402F0F6D7AF33"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf128.lean",
+      "sha256": "A78951EA69C428142D71E25677F497BBF28E6F1B8DC7D952F73539B937E3F352"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf129.lean",
+      "sha256": "D1C8482BCE4C3CDC4AE2F44A495E4F8A2102976B4CE1ADCD1F4F95E4F156D21A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf130.lean",
+      "sha256": "18B9CC630C64CEE2ED77E4DBD69042BA9F2D08993404A5C96DE8E77A6E6B859F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf131.lean",
+      "sha256": "D810E41458A7D4802A81DC23FD9FBF2B2DB8D0DC2BA3BEEBB93A1C4C699BAD7B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf132.lean",
+      "sha256": "16D3E8C73EA7306B2DB571781194AAEFF73FC264D98C6C9E21C9FD130DAD3993"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf133.lean",
+      "sha256": "B6FF154B3C4AD4A04EB4ABE9ADA34EA16450002C94B039B19131256F019CD5DF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf134.lean",
+      "sha256": "9585DC331DCEE01E77281792E10BD8D21A4A826CADA31E305DFFE81459DD885E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf135.lean",
+      "sha256": "AEC46D1EB372FABF0D55F748040F27D2907DF4AEC4C71D642E7DF2805A500BCB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf136.lean",
+      "sha256": "522CF09DCC6CE1CF1F63CD173EC0984D9A0B6A8F28E14F3D7FE0A8E1AA872DD9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf137.lean",
+      "sha256": "5E52DE0F6466A3CA6AE6902BCE8EF08C24460678BC0E7BF5668290D7737D57C1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf138.lean",
+      "sha256": "EDD4357C70C9F842BFA97F17E68E0111DB8FA444BF73B00AC226925F36639DC9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf139.lean",
+      "sha256": "DA108780320098F662B7C5DB8E69F3233CBA5950D2F6A39972C134CE19B77A50"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf140.lean",
+      "sha256": "ABD0ABF3FC76D41C923D3F7B92282DEFD9FC4D455AE0E55D794F2831A22AC953"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf141.lean",
+      "sha256": "D2196D4035303575DD3905A8D927AF793AE8C7D9DA836860C9796C93808252F6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf142.lean",
+      "sha256": "5591D7586221706A1B3F259A9E7DAD7A4D61D18A5D68862C8A69BAB2D7D90CC0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf143.lean",
+      "sha256": "6D3D3762063287A8C28032B61D85E2B64C75CB9D4BE7E38A3F37FCB256B07669"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf144.lean",
+      "sha256": "D95FBE64ABA469714F13EC7AEAFEDD8A580C0CAAC56943A32A03D0CB7E7F3ECE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf145.lean",
+      "sha256": "AF095A4EA534E12629AF53AC5BB77B220F5FE0C49C0D64948F9E66E1E3D86638"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf146.lean",
+      "sha256": "10E6D04D600D0BEED408ACFEBFA20B675770581F85036A7BACD83F2678AAF827"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf147.lean",
+      "sha256": "688093FF0F073D4249BE9368838DE8B7F8782030792219E1C725783D43C3DA4D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf148.lean",
+      "sha256": "9EDF70ADCD522034E976B6099775248BD9E503451518D91DD49336863DB7EFCB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf149.lean",
+      "sha256": "F6378DE408EC7CEC0AC7BDBE936CF63DE47770F055034CE98A5FCA83296FE9EB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf150.lean",
+      "sha256": "77F983DC0D047F3AB7315B975D395561820B08F25FFD6D5FFF02AD80FF46F8F3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf151.lean",
+      "sha256": "EB272D0325AC72FD4200BCCD9226A4F9F1997EF71F69E892A6E6A3CF8A0990A9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf152.lean",
+      "sha256": "E86C464CC0CB631E8922E5C49D3D0D363BB5FBCFFCF1FE88326A799FED7D59AA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf153.lean",
+      "sha256": "7AEFB4BB316EA9D7A87FAEE17BF143A6D11A397239212FD966152CFA32184654"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf154.lean",
+      "sha256": "FAC3297764E5E653172C3878C352630EFE41AAC6A585D4E9501357A8CAD87740"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf155.lean",
+      "sha256": "77E3171F32F1D22C5BC7A19EB8C54CE6AE1826A02A6A8EB9ABE25DDC44CC073A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf156.lean",
+      "sha256": "08418D30C9E3D4998DE8DA876E79F670B71E3D527C8FD03AF0F9C08EB3A04D8D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf157.lean",
+      "sha256": "A8A8788851D2F79D5A0966E726481A0A540733BACD7D32C3E42D238AC1455191"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf158.lean",
+      "sha256": "379F5EA35DE816FE09EB47C1A51C6AB73076E694D10B2DB8486E64C01132718F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf159.lean",
+      "sha256": "D7855A2115F1F970376D9EE586CD9119F5BE5C2AC0CE42F5BED86D4728F0C8FE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf160.lean",
+      "sha256": "4A22692327E9E3D18EA5480C4DA1F53C2ED58B4FAB80B12DE5E1D4DA7C04244F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf161.lean",
+      "sha256": "426BCE33F3F9CB8BCBEFCCCFA9D7DED1ABA9039D923A65DF1B9E31E079B90354"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf162.lean",
+      "sha256": "0177034C23E109D2AE3C2909FD45698A1747E9CE5ED236264CB891FB2C76FBF7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf163.lean",
+      "sha256": "08B59F71D8DC346FF574B5ADCDCA695A9DCFF7061136BE7520641E5CC9554C36"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf164.lean",
+      "sha256": "E903F64032A77145D492907E98D3AC23A91E709EAE74FE4B0E6E49EDAE2B8A06"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf165.lean",
+      "sha256": "E931BBC2080D949376CE1A264DA76D8270DE72A7F560D6498A9327EB0E9E6CD3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf166.lean",
+      "sha256": "D13BF2AFB8976D39810376DDE977C3E9CE82093BEB176019E1CE20583387885A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf167.lean",
+      "sha256": "D23DF1809E423629B7A76EF99BAB83AB5794FBD41D8291638A6C6844A1A7240A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf168.lean",
+      "sha256": "069168B90EAA3E0B1B69D47DCF1BB62FEEA86AE7F5F41929C1EDA1C05634BE13"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf169.lean",
+      "sha256": "23C09A06DDA4479183EA99969F73F9507B0C6DEC67A2FDFFBCE3C07B46FAB70A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf170.lean",
+      "sha256": "C77BAD6939A618F9FA61736D65D7FDA4CCDACB5C96C8D8474EE93ADEE55F9CDC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf171.lean",
+      "sha256": "055AEBFD9B41132DFA87294787355644F33A889673DC34985167D6BE796A3D6F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf172.lean",
+      "sha256": "727ADBEE6F61BFE540A415CC109DC0754E21CA975034497D10F02861E0365183"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf173.lean",
+      "sha256": "48E95CB198F06EBA4397B41352310BE46217E96847A6631E206F4BAC5B6DED2C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf174.lean",
+      "sha256": "C223BE96A4FA4D6C86DE8F23A0AFBD6E9808A8B247B00770352C9D322B823E61"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf175.lean",
+      "sha256": "E97726AD66F10A458D4D73E9DFB8C5A83DFC03B16679AA468930E854F7A7367A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf176.lean",
+      "sha256": "326352A6DEEFB44505103976A010627B8FDC616A6074846298E77E5D0A402D42"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf177.lean",
+      "sha256": "5BE03C4D33CD49FC442CB9A6AFB4BB2637AF2E26FAC4AB0764939EF157E51FAB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf178.lean",
+      "sha256": "A2B8CFCE97F3F0376705657470C1B8745162B639F1A0E3256E278387E2E1D47B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf179.lean",
+      "sha256": "0BBD3301276A2867E861D9814A832E14641D3448AF85872059BA23B1427DA4A9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf180.lean",
+      "sha256": "5A678FACE90112C83A9E084818D19A6FF829EDC0941C3AFDF7B5BC5976A081C4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf181.lean",
+      "sha256": "20584439BD381C3D8A1044A4234ABBBED54DD975DB25B38DB7A32CE0D36CBB6B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf182.lean",
+      "sha256": "26CCE65B20EE0C6064ED2DAE3EDAA4DC69B06FDAA7F76DCBD74A83855E8A85DE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf183.lean",
+      "sha256": "E2046FB2A0168DC341D008006470E7EA90A32D804947AC837C64DB115D4C0CFC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf184.lean",
+      "sha256": "D0C6D0B341F0F7C8D90C3F832EA3CDE13CCCF5A47B0B4078486283F1A835B471"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf185.lean",
+      "sha256": "AFD1CC32D271C5F3C108AF0405EF10F11BA9F96EFED5769142E5AC4122E50345"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf186.lean",
+      "sha256": "5F01E3A54A3E8D31FACA8E1D37403DC9E9BB53AA661B8561953CB30511B8A11F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf187.lean",
+      "sha256": "6990454F83C1EBAE4D415FAB188BD6726B67DA58123BC4600F2F049D18DD8D32"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf188.lean",
+      "sha256": "F3C6D1D61753C56CEBDA0E0B2B84E7BFDA08BDFFEF0CEC658B957CE3E105442F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf189.lean",
+      "sha256": "F501B0D080363BAE918A32C8602DC46FF480CD84CE6410AA61F6F1F2C0CE8599"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf190.lean",
+      "sha256": "F47B3D3E21C3A740AAE8DEBBC9E09D80A148D56B748A11AF7F2B95CAF45EEA18"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf191.lean",
+      "sha256": "401A1E7442DEFB633B938F443CCA29CAC6C0A029873EB09BF8CCAB8CCAECF9C9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf192.lean",
+      "sha256": "9C8A968271E5BC8D8C9460FFE7FFEBB7BC63CA268567DB6D921A6EC7A89AB4F2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf193.lean",
+      "sha256": "45BEDE545BEB182C9D929A52419AF3A5491F2D7045C24AD1AFC9DAB11C7B9269"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf194.lean",
+      "sha256": "65A39D6DC1E093A154F512B6F9BC07B8B2C4AD6E4A8D6A472DFC38391BF7BF9A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf195.lean",
+      "sha256": "C24AEF81B60F2EA8F6CE82A94D266465C5C3F163672EBBCCCB926ECCF7AC94F2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf196.lean",
+      "sha256": "4A888126D4ACE47E749883DD2DD7825DC2675A9392D5FB04356E72094DEBC801"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf197.lean",
+      "sha256": "01EFFE5558D4889AFC10CDAAEDB4A206FD7A664F54F9359DD91A2E1BBB135CCB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf198.lean",
+      "sha256": "3BB3C973948A5DFBF7EDABA049C8C78D0888165BE930E6309F2B79C2DF2B9B5D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf199.lean",
+      "sha256": "CD0B0827153A8C576E18D187C524D04E1E627EA9A6CB9617D1E4B01F44FE8D6D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf200.lean",
+      "sha256": "0F08DF4E83C9219576C12A2C3EDB02FF6EFF0F926F94EBDE4E8E685B91F1DE45"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf201.lean",
+      "sha256": "1DBF819770AC447B783A2AA6072EA6FE2DBC1852397361BCC550CA71B42660DD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf202.lean",
+      "sha256": "E837F97A55C2148247554B54049F155A5DD1233762F819B763E39EC3E5C4D9AA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf203.lean",
+      "sha256": "00D4FB9B1F337C0D91800C390BAB68582AA9EC635E68B082C6E7FD98C797BA96"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf204.lean",
+      "sha256": "709747B71856498D1194BBE0D3D5C93AABA3D15E5698D50A3BCE256569AA65E5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf205.lean",
+      "sha256": "FC41DA76B1BCA3B87793CA8289EC5C95BD61AC8D0151068B13F79E3963548D24"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf206.lean",
+      "sha256": "D6A3F1BD2FEB027D247F5776FBFA0DF67C2AC2EDA9F198AD32CE3BAD08133DC1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf207.lean",
+      "sha256": "52A9F4933062D7B7CBE1C9029502AE56220DFF8352BBF5EE3C2E476FEE8A9862"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf208.lean",
+      "sha256": "F201001E6BC167B0B6059390AF974B7AF950315254FCB040ACE77174DAF50250"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf209.lean",
+      "sha256": "AAD8FD55001B51BD8F7D0326D5CC9A5B9C4B9BA9EFC3860C943FE559567D40C6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf210.lean",
+      "sha256": "813600AB81F414140787625A64C3F1E875B6BADF36D45B9BB8663F7119EB1BA8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf211.lean",
+      "sha256": "DC3098AEDA6B15B68A233D7873220CE48568BDE1AB1F2533CFF39DD3F4D9DFB5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf212.lean",
+      "sha256": "34BA036B196601397DCC1F1091E9EE7F8FD8524925080C71318830F839D55437"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf213.lean",
+      "sha256": "74739322301993CDAF0F67DE6FD5123F9553FB94E2D4347DFA29C6F30615FD5B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf214.lean",
+      "sha256": "B2E8D94A72A24AAC6DAFAF3CDA57F5CA740F2FF9BAB430CAC249CD238BCA6760"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf215.lean",
+      "sha256": "92EFBE0D42AD61D6ECEDB3E0EA237D17CC35AD278EB39E8D853D50DCD45A33EF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf216.lean",
+      "sha256": "F42059EEF352045BFB1DB02A8E7E70B0FE31DA76A4318DB184D21E47C206D204"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf217.lean",
+      "sha256": "9F071769665ACBEB0A699237ADB312D8ED8EFF8FE94F6849055953E32A5DC07D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf218.lean",
+      "sha256": "AC2CB27DA11520E5F8C284C5EE748AF26E5988D68872536C480BDBC11C0C49D9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf219.lean",
+      "sha256": "8B18C58FC33A87A5DC06499E46D0702B795EF516C8E729ABBDF197BBDA6E8755"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf220.lean",
+      "sha256": "2C7E11598D3951D59CC1E0E6B2045A0014086A37D2C0EA5D3D0EE7426B274592"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf221.lean",
+      "sha256": "8039B7C9FF7915A9902A74F0023227DFCF2220B871D35F6DDE7BA6AA06B07608"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf222.lean",
+      "sha256": "B75D8D9EB5DAAC7628974345E91F5C22B2A8A9F53956C0E96A52D65CB0E0A898"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf223.lean",
+      "sha256": "A590A0B4F29E4844FDA5284348AD5E554CF73C99DBDB8E7302B9252470127E27"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf224.lean",
+      "sha256": "E7BD3BF4DC33E6AB3731493859E45E904A358F710EFDAAE5E69A5F65F45E92DD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf225.lean",
+      "sha256": "210FA7D0C7D1D309DBB81625BFEBC1EDFD58C9E8FC40371D94E4C0CDA604F3A5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf226.lean",
+      "sha256": "DF4FBFFD3EF5693E34A969984CFC4423F060BF425538B1D4AE32B8A682431A53"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf227.lean",
+      "sha256": "5C26012BB171E94383E4B1FA1E43B67E0B73814C90684FDEB2260C7ED4753266"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf228.lean",
+      "sha256": "E2C21859EE522DB8EB6C7BB8EFF6A1E61E119F1C474B56D2582BBB210C7D7217"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf229.lean",
+      "sha256": "911C9A97E49F0F1E3AAEC632D750DF02AE61103C09A641BC37D58B816C3F322A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf230.lean",
+      "sha256": "0AA0D68349CA512121BC17DF0623B6A5C1E8F9395A1585B9D1FB583D96603F07"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf231.lean",
+      "sha256": "67729FF173B6BA064FD5562AF92E7E3202E60948602716D2506B5A71E2FD1612"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf232.lean",
+      "sha256": "4955ECDACF193B53F4841BFF1EF0374413637BED2E3B9C5205F13C1B8EC08C84"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf233.lean",
+      "sha256": "B7230F332DEC897F54B40E21450730B0E0E5CACF4340BD56001CA9D2DD9255E3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf234.lean",
+      "sha256": "FECE68EC99331ADEC3B06FBB2170ACBFE067C3B40705D7801FB22026E1BD6444"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf235.lean",
+      "sha256": "C11C367FD2DF5F08EE87331A50AD6189F9A2F6F90B5BB35B7F2952B669B689D1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf236.lean",
+      "sha256": "BB11F6102738BB349FFC64FE19CCEF0795F0604E3980B067ACF3716B479B4EE9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf237.lean",
+      "sha256": "E9059C3C1C0360B0D37651FC267737071278AA89BC84ACAC0600CB33A3FA40B1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf238.lean",
+      "sha256": "74C1C60C8DF400E61D7E74094866F67C51394B10E53F38A2DA79D3A36A48FA16"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf239.lean",
+      "sha256": "398BCE16863C551D9575B0F116BD49FB0C76E385BF258E873FD36228EE456EC2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf240.lean",
+      "sha256": "C5855B0AA0F967463AA279D2C0887B30B387CEF920220BD89F2777645DF6095C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf241.lean",
+      "sha256": "1391D22F641ECD2DF380CAF706CD4E78B1D1C9C5A37A165C163B32D9E71037B2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf242.lean",
+      "sha256": "6FEF9AB412C20ECA5375524AEBE125E15D0D38F16F5B52EB51A37CDE723201EE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf243.lean",
+      "sha256": "897FC2AE997EB1B75D56BF076FF401F4F5286245AC3A6D47C155E055876B8CC7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf244.lean",
+      "sha256": "33F273CD08BB906C728961497F13A973FD57411C76414EDA952E92BF794FF679"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf245.lean",
+      "sha256": "0C10F00B563B36AE045B281DF8D37B6BCA28AF4EFC2E13C22A3537C589E09C0D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf246.lean",
+      "sha256": "2DD16208D322D3529B659D4CC25ADB6421829261A0B562B0363B4E53612EEAAA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf247.lean",
+      "sha256": "181CB9CC8523B164ACFE29ED0E2B1618CACF928FE64288D5A7D724410FE47B43"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf248.lean",
+      "sha256": "E4ABED9138E042615F27E4B5277CBFAE6FA51CD19FD374D4E0500655805C64AD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf249.lean",
+      "sha256": "ABD96E4220CC3670DEBF2E4C3CBD0D629D296585E01CCB9BA537C13A1167A69B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf250.lean",
+      "sha256": "3927CA5783D7E094FE4C57F68DC1173B344B39FACE4F1CCB041A98F45956614C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf251.lean",
+      "sha256": "B40DAB57C0BECABE69FE4ABF1B17EDDD53883053B41D597283582EC1C7BBAAE4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf252.lean",
+      "sha256": "A233F8370CC8789B3C6189DC79105A8EC7EEE3D2719CC03D3C7A2EFA3B75ADC7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf253.lean",
+      "sha256": "E50848F1FB0B23E196BCDD75FB3AC74CFAA6BBFE20BA3E2EF67A5A64D3C58C41"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf254.lean",
+      "sha256": "63716154A90BC65AEEB96ADA096D9D300306C14EB513985B68336C3DB8EE237B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf255.lean",
+      "sha256": "D3F7EC78790B1E84F7166B2A8EFCA89AE77A03A016614E532621B1D44AA47607"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf256.lean",
+      "sha256": "7D2D4140A77B2CBEB990C5892172956AB35F5E9FA60732CCE7AE48E10B82E02B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf257.lean",
+      "sha256": "47F082326976F01B6A2B3D418A3C3BB202F32D7E7AE610CE9CDBCE7064B071D7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf258.lean",
+      "sha256": "F8D2FE057799C1D5EBE12B08BDC30D1D72F7E1514FF8BC70AF9BC820A1AA92E2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf259.lean",
+      "sha256": "E704095E0694DA09B30C74BB133186845F68E5BC1539BDC32EF7AECEEE19796A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf260.lean",
+      "sha256": "98534801B617378459FF422C6DDB470AD2AC5DD013270F0BC4009A08CB185537"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf261.lean",
+      "sha256": "313E84686E0DA8235A0AB813E687A9292F7327AC505C9F739A668866E18D2156"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf262.lean",
+      "sha256": "179BD9E4620E74534C2FD4D27B7FBE530B7C170BED7CB4D6F04DF4366DABCFA7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf263.lean",
+      "sha256": "77A3B567339280F36E16E81ADDA0FED01D645630425915DABE050EA579BDF6EA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf264.lean",
+      "sha256": "D21EDCEAD624CF72ECF65551FAA338DE2FA584C45807EC24347047FD86CDCE73"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf265.lean",
+      "sha256": "351480C8C538F7DD1E80509B26FE3374A7E95EBCF04ED1E7287567D8A2D30C1C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf266.lean",
+      "sha256": "9796033CF289F159485C174E50ED7F19F7E545A0CACE0DD733FA592761BEF3AC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf267.lean",
+      "sha256": "919D4774D2634C9488B788D9565C7E2EC94FAB1038B05D2CAA9FAD6750484ABE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf268.lean",
+      "sha256": "41761D6B684CF2F33557E1D39D3190F2D9DC6E1D590A50B2C78D588E81807D7C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf269.lean",
+      "sha256": "7ABCDCD35A3901520291EA32A38085BDC8D6B93CEF2CE209A6ED556C828E8CD7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf270.lean",
+      "sha256": "9CB270881F5A5175D1017A885182955401558125A0007648D5DCD637B3FF1C81"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf271.lean",
+      "sha256": "087C3896CEB558A3B333965634E30B4224541C0F6006F246AE90847D8118B157"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf272.lean",
+      "sha256": "DAD05B73CC6937E9E28393E0008F015BFD2D92A5FBBD8B5DB3F603B1CFAE31D5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf273.lean",
+      "sha256": "816015C1C55B2770E5A395A9559DB60D9B2FEF812307EBE4B22A04D3C668F3FF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf274.lean",
+      "sha256": "2D3FABAF5E0A5221D758AF3F8A901BB85E9DF275279895039A5EC0F01CFA330D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf275.lean",
+      "sha256": "38A080D0F6FDC09F3AE28CB6FBFD1B2FBA8633FC66B7127D405EA975A588CDE5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf276.lean",
+      "sha256": "8AF5E10D7BBE930694F46A80945B1C7A4F7FF52743331332629A1C72465B1089"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf277.lean",
+      "sha256": "3D755DE62E4343FC155CF04EC655F9E535A48A39E925F1B741026CEA0A1DDC3C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf278.lean",
+      "sha256": "596A9E76C875E397681A08677B857ED78E23EE7ECABEB1CB01487751ABF365C2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf279.lean",
+      "sha256": "5D55D327AD5AA25939AC07076D9512F95727E7278D605E58E5E57DE64DB50660"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf280.lean",
+      "sha256": "D4448E7D873FD4D0AC9ADEA8C0FA40F178A1694D9C27135A964310FC5E92FBFD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf281.lean",
+      "sha256": "4DBBAF937FD1890243CBCD72C085735397BBAC50FB02C4E67F5FC51CF9A9FCDC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf282.lean",
+      "sha256": "B27810BE3FA88EA453027868401D43D6E294CC9EA285B26D554973ACEFF71ABD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf283.lean",
+      "sha256": "F3F63AC540F72ED1EF4DA676E857FA9C2339E863D51FBA8FB879CF4BD6C24FE6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf284.lean",
+      "sha256": "E40223C86B04EE8CA212FFA5C616BCCB8136DB4DCBFCFB358AC4861B4BF7F40E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf285.lean",
+      "sha256": "A562A214A42DA6F5231D81524318CB376C9BEB5BE8F220550010458A82B10DE0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf286.lean",
+      "sha256": "1538EFE52FB8370648E5D21F1DA3E01DF4EA140A372566BA9D6CC29D0166567A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf287.lean",
+      "sha256": "35C65DBEEEFAB29F444AE8D821442B85885380C1D268A74FA93ED55544CD497A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf288.lean",
+      "sha256": "3A54E09113EA83BE8C7E1166153506810973D30D0C975A921BB728A34570CB1E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf289.lean",
+      "sha256": "E7D63D591CBC4A82466D3D71816576CDBBD86EB63FFEEA4D3A8341E4CA0DBD3D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf290.lean",
+      "sha256": "5BDA35C0BD8655C151B37626EC795991653241ECB4C532215C7CADA8BB1C6B21"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf291.lean",
+      "sha256": "1DDD3055C242ACD293885EAB573F2B28572337F064D9DA6536CC20B94F054D99"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf292.lean",
+      "sha256": "2C147F593130ECEBCD9A282FEB68C21A9FE7B8ED8D5428515BFDBDB906B68424"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf293.lean",
+      "sha256": "56CD123662FEBB32BF0AE8305C55C8153E4EBC55A33603F77FE39BA4AF558C76"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf294.lean",
+      "sha256": "1998F825B2FBA00131FAD769F74AAE6AEEBB007715AAF85C5A66BA7562BAA3DB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf295.lean",
+      "sha256": "CADF7CD69DDB3D4038A0B6A8765A9D270141F4FC19800E4B2B7A4A585AB4005D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf296.lean",
+      "sha256": "C087D746CF8410952E141A2F9517FF663A33DAD568ED3184BE26CDC7D65F311A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf297.lean",
+      "sha256": "A04D693CF0CEBB6BD4FD714EAE2F0D156D43B6592F820BA7E7EA0B3F27568E8C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf298.lean",
+      "sha256": "E2DD9F43967697351473D47BA8750D180AE8EBEB4F47E7E601150CA154E3C270"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf299.lean",
+      "sha256": "293D804528E22AB1E89E831F22EEDC1227A31607B4A3F6A8071E1B976945F9C0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf300.lean",
+      "sha256": "47AC2DB6915E47BE399267C43F62B1A3E6105D73B2428E3638725C36CA74B4B6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf301.lean",
+      "sha256": "EAE58E61DA7780C03CB9BE8D815DAA975A9634E1FBCBCADB401FD95840E42F5D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf302.lean",
+      "sha256": "3134D98BB1D0015777F5FE1B90004DB576632CE6ACF39619F7584031C7EBE11F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf303.lean",
+      "sha256": "E24FF0263152CFFE31139AE52EE49FFE65296BB179272C310EF87EB4033376FB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf304.lean",
+      "sha256": "6075BA7837D367AE3FA4AB5125BD549CD820A8A73E59DD6497BAED318106AA21"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf305.lean",
+      "sha256": "92AF1A41B874104BCF5DB2082B39EE8953C578D6CEC55F0EADDB4DFDD6922218"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf306.lean",
+      "sha256": "5AB3097D4893CB86692DAD14D6FFC84366E45B40365AC880821DD2EC835AEF7A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf307.lean",
+      "sha256": "4A7665B3EA45104DD3D8FCB9A839A4C019D4275D7E34243ACB5B05EC278A89F8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf308.lean",
+      "sha256": "626143EF76A9A71C2174839DA44135421B78FEBC5BE6144D56328C02BA738DDD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf309.lean",
+      "sha256": "3C2F27A9248246A1EF1F94B5564030A2DD67549037ED1193BA785408105DB565"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf310.lean",
+      "sha256": "D8A8804573DC476D1A319721051F017289EA2EAA0B5576101B5FAD1EBA009228"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf311.lean",
+      "sha256": "A8E79F3E24140E8AEAD73FFF36636D91AB7625F803FAB5C1E0ACCDEB66343163"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf312.lean",
+      "sha256": "20EF2F49D5DD803F8DA187F8960113D7ADEDA3D2335EA12749AD2899976D350C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf313.lean",
+      "sha256": "50C95AB7B612006344AE36661B493A4AE27967299E920393AE152F9BA95A2721"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf314.lean",
+      "sha256": "A18C95D68AA8EC426A892D63A9177C62B78D81795A96932D06E339D45536D501"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf315.lean",
+      "sha256": "2B86039094A8C1EF04984D99C2D7AA1E441664778F4D05F308B2FD3F57CAE58A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf316.lean",
+      "sha256": "5A709818A7F5520562D2E4FA08BD46E2438439D2B19F4AEA5C7F9F196EB6EAFA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf317.lean",
+      "sha256": "DD85AEBA451B42DC4F9D66B44B02ED7C53A3A7651A62BC3192E5F540309A6DDD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf318.lean",
+      "sha256": "FD4A7B6342A22415B7C7D1FEDEA37600CFE632C72A013D9806A59E6CCBFC0F2A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf319.lean",
+      "sha256": "0D6C4566F18D46E1AA360216190A6378666BC5A5C17C841ACDFE770FCD5F73E4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf320.lean",
+      "sha256": "1370210097FFE0D1417C4ED520CDE290F4AF3D301AA24200246271C119FE3B8A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf321.lean",
+      "sha256": "C6C2B8BF217DEC8E438F0F11CF1951C42A155BF2A08FFE93C84F2A11DE75D3EF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf322.lean",
+      "sha256": "A881170025EDE7863552F819508C1995093E66A6E619B52B080C0FC545FDEBF3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf323.lean",
+      "sha256": "E769894CB8021DF6931B53B911D70C3255D8F06F654158595A99FA1DB1584649"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf324.lean",
+      "sha256": "0F43BCDBB6AD28C43E1051B31F596E9608E159B2CFDCF0A0A05FC1E570B21EC0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf325.lean",
+      "sha256": "3871231EB678EA1BF32B60CCD29BB0B8DFAF98C82F753E5FF78F9B748BA5DF91"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf326.lean",
+      "sha256": "BE2E3E908D6146B4AB596E099A4DEBE265058086413CD0A78F0129AFF7B1D0ED"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf327.lean",
+      "sha256": "DBABD5AF90D454A345C056F32AEF2643A5080F8E32C8B7118BEF2EA3FEB87B86"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf328.lean",
+      "sha256": "2DC896C3E59CD8B8B08A32E4B8A4B758128EF8BC51027ED9EBE134CE68913591"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf329.lean",
+      "sha256": "7B22CF66137F5B1410DD22079E83EC93503F68140B62E4EB76EAE6CC37F6EFEB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf330.lean",
+      "sha256": "BBA62BE265AB8E52448EF7565E305E345B579828369A56633C0E1599BEF036B5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf331.lean",
+      "sha256": "46DDDB71B43DC490A7A47CD78B1D3D2B98C0E4F2279F54231B43CE7297845489"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf332.lean",
+      "sha256": "B8F0C1112E45C1CB02FB1393B4947AC2CC1CC30FC8ED9B6ABCEC082CD0D91A63"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf333.lean",
+      "sha256": "5C5C1D2C0089A18738C3DAF77706FA743A759EE29971713215E2F31D659837FE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf334.lean",
+      "sha256": "824E374A9B107F134A89FD55E86B5AFA9BD99D46C52C3D79218311B121FD614F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf335.lean",
+      "sha256": "F6ECB5CC66D3FF2D4B07C3B5369CA2BEF2FEB70BC2363E563BFAA4779F43FEA7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf336.lean",
+      "sha256": "ED9A839F3D8DE04583A16F69104A2E7572E13005FD4680F8272CF2A0420D3EA1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf337.lean",
+      "sha256": "2C179B8668169D9294E49FBE82DA9209A7C9C083D3BFC0AF629EB5D5F0F229F6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf338.lean",
+      "sha256": "5D61A6F0F4ECC986F7BCAD218F44C5911D612552F1C5AE646B667393BE5314EF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf339.lean",
+      "sha256": "EFA6C02063368E810F1606E748C7458EF6F6ECADD8C40422E420478651679F0C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf340.lean",
+      "sha256": "9B195BFBCED3F17C5A3AD99994DF5073D7AE0BD8D7E505D6C749608DAD66227C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf341.lean",
+      "sha256": "624B15EB8371FA834C743E5A12B57B4F60873A4BC21E8166161534BC194314AB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf342.lean",
+      "sha256": "23D046F148F4FF6652032ED380B060A76290222FD92AD59A1EA50D518051470F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf343.lean",
+      "sha256": "0ABCD650A0767D77F99FD1AAAFB938A8DE7CC6708B7A813D9F9FC90EB304B735"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf344.lean",
+      "sha256": "D4C4D833780AB207DFC5C494EC8BAB32C537F6752651E12D5A0B492A378CB072"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf345.lean",
+      "sha256": "791350E035FA665B7E22F75BE20B2FABE7492DE9F8440602F86B9C48382C8EBF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf346.lean",
+      "sha256": "D78ACCCB88216FE96E9B6F8607BC29F7ECCF3EA8A2584D0EDDD8097ACE227C19"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf347.lean",
+      "sha256": "5D7E195715B9F4A13C72E156BD5BC5F6F871ACD48E7255E08D988297F9976CCC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf348.lean",
+      "sha256": "4F06BC05AC69DDC2B4FC1D4140AC7D62E69AB9079529A012193EDF0FCFC6DCCD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf349.lean",
+      "sha256": "F5ECA345ED576BD87B7DB401EA53451F3E475CAC0A16907F3AD735A3595D5CAC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf350.lean",
+      "sha256": "AF7F2DE9E012C4B0FDC1F62484F9D69BE17F9F3042CFC7A9FC86911C94B3FD71"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf351.lean",
+      "sha256": "C19A22C1A74EB101BF886E73754A8A56D6483654463DF11556A6F69A52B8C8EA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf352.lean",
+      "sha256": "8740DB61DC03528912F49A6F232B4068EC1006E4B49BF9FB1943D176DB2EDD0B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf353.lean",
+      "sha256": "084D1431EA8874E04D9B0B8B3694A9771C262DD980D29A039A325ED0D7FB5750"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf354.lean",
+      "sha256": "E55CF553CF296D73242332AC376C73E66E207C4B5AFC622121FA44EFC4D8F2C8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf355.lean",
+      "sha256": "BFCFE3F27ECD65FBA2BA97259CA3C6BAA739F105428E898653BE278209DF51C7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf356.lean",
+      "sha256": "496F588C8D8351FF859CA5A6102DF7538DCFF51B88A391CF9E9844168E495D93"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf357.lean",
+      "sha256": "98C24DA53973385122DF82EA22B0C7B81ABF9BF7B2731B28044DCFC430C79F6E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf358.lean",
+      "sha256": "B36E1F3DC978FFD8A1127CACCB247688439E45DBCE12F21547048B09E91622B7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf359.lean",
+      "sha256": "000780C6BCC48E8DE71E614F2438AFF6AC1F3B550D3801049B8FF3EE9ADEE6FC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf360.lean",
+      "sha256": "6310237CD6B68C0D63085AD06F9DE8CBE5B264220357D9615D7D5EB36275EF6E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf361.lean",
+      "sha256": "B9A6D56DF9D16E868C76F61BA2810E5855A53FBA779BB1E4E39994246BCABC9A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf362.lean",
+      "sha256": "E00814CE77F72868826A0CE7161FAA43B97105CAE19CC7B4727637B0403A0D98"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf363.lean",
+      "sha256": "7723173E25E0A60A85C0D336EB0E73F511B5ABE691FF4EDF4FFB55D463845646"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf364.lean",
+      "sha256": "C3D6B85E1AC4C36BEB2A6B43701C9C48A8733F3EA8A275CAC7A203749748D3C3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf365.lean",
+      "sha256": "DE44F6DDB9B551F155DBEA122E805C08929A630CE991A379B7FEC0F0F9495991"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf366.lean",
+      "sha256": "42CA6EF72D9993FE9AC2A6063301222DFC75126581A6C5C71DFA8157D597D0FC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf367.lean",
+      "sha256": "51BD081D2AF547802B1E39817F176ED1573062FEB5BDC28E6BFFA5BA148EF840"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf368.lean",
+      "sha256": "574DB4994C24113A1A2FCAA54212D71F1D9F5C99F893089DD1AC023C6FC8E6FA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf369.lean",
+      "sha256": "DDA2C057C230862B81A4D8E6260D55D150938F039EF8D129B861E3E132C3D494"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf370.lean",
+      "sha256": "D153B2B1F09E698A3E15855A89A94465BFAA53084B2E4D26BF44928404FBC129"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf371.lean",
+      "sha256": "B2212A3B81CFF1D08253EC7F01036C5E566F0D43C73114370A4873563D52707E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf372.lean",
+      "sha256": "E357C4C2802B801E722DFD0817B1D50702BC5BD5DDC5D66D869BE325B18E4B36"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf373.lean",
+      "sha256": "60A8E1C55D177A7E756669FD3ED1D7A11B1FD5D3C0E8CDE76F3AEF5E41830CAF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf374.lean",
+      "sha256": "E200C8A802060BF0A02FBDA096F9C1FE17FD4418988421423FA9C9F869AED69A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf375.lean",
+      "sha256": "B2A8053EF7E22951BEA60B6DBACED46B3C8B9BE098E21FFD9DF792D92CB6C0C4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf376.lean",
+      "sha256": "3A366076415FB4CF9D1754CB390D6A9A1FAB1C839EA081D75A125F4834EE7F2C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf377.lean",
+      "sha256": "B1D910CDA5BBCBB66D103231158F6F3FDA9548813BA55B098C493897A1B9B0AE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf378.lean",
+      "sha256": "9E95280F8414D676586E2AB8A7594D36370306688B2787F37ACB3AC2BEC71E74"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf379.lean",
+      "sha256": "E6AC0503F90A75D80D20937638BED2AEEC7EC0705D5DB9A655EA6C6465ED5386"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf380.lean",
+      "sha256": "6B211A649535DA2FF8E083E5018B8A7AA742C557D4D4817279D685622B3152EA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf381.lean",
+      "sha256": "F1F0B7D810E7DEFAB51841283A4F45341028F53B44F983E6DD23463F1B975747"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf382.lean",
+      "sha256": "823DF24F0BEF1E26F77FC738E1F0C29581EAEF1A0F541888ACF1998A5A79DC51"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf383.lean",
+      "sha256": "EADA18DDDE848CD4D2169EACB740B50C058E005D06455D7357FF533AC66580BC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf384.lean",
+      "sha256": "3C79B60DC4202FC031AB7757D2800A82AC5A1892523164ADF7FA0CFBEB78649F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf385.lean",
+      "sha256": "F1DAD68D5F6CCE3B241A4B88DACA2E4CCB6B877ADD6EAC7C653648F80A0302B8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf386.lean",
+      "sha256": "1E7B0E580E4F1BC85CED91073F546AF054BB63C151538E12293F3388B0B8FE16"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf387.lean",
+      "sha256": "10F57B28A2AC851ED5BA44EE0156AC6270C2915C9246D9672019963D82F42EF4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf388.lean",
+      "sha256": "538AC8989B002BD7ED875FA3D2435B56D7B05DACE271DF0EF48FCB5E4A9EEE44"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf389.lean",
+      "sha256": "07EBD783E028DD128C470B44FC4F49DA88DA1A99C255A2A7129CB4D92A00E148"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf390.lean",
+      "sha256": "0607A752007903C17129105220A01A70F3851CBB049DC2E484D1A9C91F88323B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf391.lean",
+      "sha256": "DECBA0F4D91C08925C415EECA0DCB70FB001D1838BB8FAC0B9BF3AC3680B1EEB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf392.lean",
+      "sha256": "13BAAC24B7622058439A24E3C5AF9336B70A197B61738911D8310101E766ED63"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf393.lean",
+      "sha256": "D1F6CA99849F8913450D5A54C5E5D851C9E73E9AAFDD1499E222EA1965D12C3D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf394.lean",
+      "sha256": "C3247C86723409924B0A4E0D06106F821FD66615EC47704AE1744A20CC7391EC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf395.lean",
+      "sha256": "584E43D6C56C94EC7E8F80A95AE61671573A3919C18E8AD30E4D5713177B2F66"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf396.lean",
+      "sha256": "47B5960B34C7C931AE2C672F16C80B2BC1CF88A133A72B1A575D24D8791C1AD8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf397.lean",
+      "sha256": "81598CB42567C061F0BA3FC584BAD2DC2E5178817D1E07D3E09F945A7B1F597F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf398.lean",
+      "sha256": "509034A81BCFA4CB7D6A7002E850D69D1077762E9409AF9965D065F2024EBF21"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf399.lean",
+      "sha256": "3989EDD0A8E9109C771815C01AFD5F83A71BC18247A42E05737BD4F4E305C816"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf400.lean",
+      "sha256": "FC6BB17DFD7737AD5884CB0927D4A498EC6C9BFA6DC2D1A2C781FFDCB6EFE4E9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf401.lean",
+      "sha256": "19F1689967AAC4CC967C46E82D194ECADDFE22C71CBB75E0B821A46D86FC5B09"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf402.lean",
+      "sha256": "A615B823507165DD77D9013F49E0A9BA04CB2A1EB7114C9FCD1CDDBB693FAF88"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf403.lean",
+      "sha256": "C52BBDB26A8D1643C04CF0C418DD2A2956AFF6A57DB34B4E84037A0C0363A0DC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf404.lean",
+      "sha256": "D86E9B5BCA42EC7EFEB95052F5DFCA4F90E32ACC5DFBCADD1E76868AEFF33D45"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf405.lean",
+      "sha256": "3A15D9D024697549895ACE0AC1A68458DF7DDED46730C9C6D8E4BB03004B28ED"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf406.lean",
+      "sha256": "BB8C6577578325B3E8E766A92BB447E56B9497B80A669757F81662790875B70D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf407.lean",
+      "sha256": "7DB6D96038080052A92C7DDA40C91EAAD8A91802165C85BD414CE2B953D24CAE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf408.lean",
+      "sha256": "5D913321B7E5E9D531C59D26B9F9C10867E586D28166C935F4EF363ABE5A496D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf409.lean",
+      "sha256": "3170460131C36978C10215025B2D6BA7E72F961F8396F141F43090D91399B744"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf410.lean",
+      "sha256": "2021D993E249ED769AC23A2820BA68D29E37F14EFD3C1DF1A3B8015C6ABC4EE0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf411.lean",
+      "sha256": "FBA68ED170430944AAF0E2F9CA7D39106DF626F666E8834321E7B958FE8F54A7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf412.lean",
+      "sha256": "E67A474AF8F04AADED868F750698DCBD8B06C1191FB985810117EE48EF56565F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf413.lean",
+      "sha256": "FAB3E023056C896294A58C726B21027E0F800A81120D54B3D560C935A83B905F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf414.lean",
+      "sha256": "92C1C2B1DDB45722C05AE9F09418CC4F7B400EED356AB6D944ED240953BB244F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf415.lean",
+      "sha256": "B1F010B325022A42685BE4DE92673B2592EDB2936E7F65DF35D52425CB7A7451"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf416.lean",
+      "sha256": "991EE72E76B0C9466403F65DF8432CE6742050E8A720D49EEF56EE8F12F2354E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf417.lean",
+      "sha256": "41F7C24D448E3D02E83906DDC8FFCC92CF906FA9E291A9F24C62974BD3084E80"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf418.lean",
+      "sha256": "5D5A14B593740AC46C426658EE5CEF5E446960D53C56FDB22FF90DF141E4182B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf419.lean",
+      "sha256": "6537CE51DD9EBC607D14591B0328F1F885180C4A545ABC8381999C0245A7CE6C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf420.lean",
+      "sha256": "99F10E8E1D8B3C42462F6F4F498CA2353209E532E5A8283C20A558F90809BF5C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf421.lean",
+      "sha256": "E50D55B4664188CD0EF2198BD171AB20D9582A5A34B015378ACDE457230E04C4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf422.lean",
+      "sha256": "B58CBA5C5E1535BC51517278C583AD2B25BFFC917A9EF61816EFD1BB2E6AA6C7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf423.lean",
+      "sha256": "96CE0F95CF48C34CFEC1159FBE2A0B01DF431DD7584E3A308CB0AB3F498CA598"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf424.lean",
+      "sha256": "0F0E68B0119B22A8CB4C89621EBCE3DFCCD72E23DE64661C800A82693C3F1D00"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf425.lean",
+      "sha256": "127D423697073D9BDD26FF94DCE4D12C63699D2A07FFBE06F77DB691A4B4B3C4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf426.lean",
+      "sha256": "6E8B108987AD71F023AE6B5B198B7A07810D5843AD28D9F3F572CA0C1A494487"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf427.lean",
+      "sha256": "F644AC9B1DCE2244911DA3A6B22EDF08634C9993A9577402F946D80C9ACDF61D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf428.lean",
+      "sha256": "D26DDE74571177BE75FAC298F239B630B87170E02330EDC81BC1174C044C0218"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf429.lean",
+      "sha256": "B0CC085C741216C0E7BA238AD7D712DF680CF8A7963E2059EB4F137F75882681"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf430.lean",
+      "sha256": "77DA86E2E545EDF77B641C7A6FE78E272A224D321DF4110296024D9C954388FD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf431.lean",
+      "sha256": "F6C2C600D474BEB45E9166A92147A46D38FD7BADC0614C1DAA51170C0F799A37"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf432.lean",
+      "sha256": "53FA3D3457BE46032F61F553F3C83F2FD2D81BC215426C25B68CA35A545528BA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf433.lean",
+      "sha256": "8302F7F7037EA2AA0DD1227DD6A799394F69B64D838553EA267BE834BB31173A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf434.lean",
+      "sha256": "5C19D3E32DA7544E614AA0352DEF1B3337ED457B277ACC32F4B5C6902E4B748E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf435.lean",
+      "sha256": "8CA48C5325F20EB43A43F50021CDAE78BC3178EF6763995E57BECE99D0AC321C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf436.lean",
+      "sha256": "49843437BA62F5D4C6F360028842F5F9FB6939778821253DF730CD0A030C8240"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf437.lean",
+      "sha256": "60449E94A2DB76902B98F75D412707E2F271A9463B2C54FC4C0D3E91640DF19A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf438.lean",
+      "sha256": "96EAACB5FCB15783B935E2E45B86B067BD7D1D282ADD423FFCB0F1A1D40495E9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf439.lean",
+      "sha256": "DA36FF9C2448BC5693961332ADB827A35C48F0BA82FE305CAF181A08C4A9B57E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf440.lean",
+      "sha256": "48EC76C6A2704DA629DA6EFF0BA2ACFED89D79A59B25654BBABAF1749F07DCE3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf441.lean",
+      "sha256": "776346141B9954277BDF863F356CE33A8DE3B742BFF8AE413FF3B37D63338688"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf442.lean",
+      "sha256": "AB23120F45680EC6282CF3D09FFF893FE10A248EC32CC4EC1030D9869BD47E3A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf443.lean",
+      "sha256": "CCC548132D26E76B43661F153395D16680A976F2A2298D81945485546065CC75"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf444.lean",
+      "sha256": "E1886BDFABB77470CF570200C3CA298C86EBFF9FAE02C78E06E11F15B3A03503"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf445.lean",
+      "sha256": "C4C33D1A97990C8DD3E1AF4A73F717CED50675C5AD689006BF562810C01385C4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf446.lean",
+      "sha256": "C85A9B289DFE71AAF291A20DB50CCE0D13795D254584BF5FBDBB8B4C444ECF11"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf447.lean",
+      "sha256": "33932DF83E3CE89DA744769D76093945B0FE33166A21B05016CA84A279DDF2FF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf448.lean",
+      "sha256": "A7F3652B533D2AFB95985F13D6DBC4119B67EAF54D5D2BCF247A6751BF4B687C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf449.lean",
+      "sha256": "A35A75A6FEA7DCD5955A7CABAAC398D5174984A25E4A9DD3852599838315CFAA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf450.lean",
+      "sha256": "DED1F168A429332B594D0852020ED80DDB36FCF48C609840E2E98FCE5FD2CBD3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf451.lean",
+      "sha256": "7302EF8E6AFEA1279D04278F89634186031F257350D364A84C92E391DB36FDBA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf452.lean",
+      "sha256": "A496A449A7347DB8FC891932F8736D0496D0D222FB9430E91E1242749628015B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf453.lean",
+      "sha256": "5D30CA731A8BE3F5A84C90B3664B4274A9F1621508751F01957BE4C565C3DCDF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf454.lean",
+      "sha256": "977F0C0FB1F168E4C7CB417A98EB4C9BA71F41242A80A0AE837F9E1890CC1B3C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf455.lean",
+      "sha256": "FE2B7756F01BB88F35E4EF1C045F0D3F44532B2BE2541BE0E695BD0748256539"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf456.lean",
+      "sha256": "309D23B3772B58CF09787F31EE2607C1AA92A01EC838DD66079349EE33644626"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf457.lean",
+      "sha256": "D9A4E9105E0323112298988259030CE063642AD7DDD5753E3F2F60E6E8ED4B9D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf458.lean",
+      "sha256": "F8E3A3A77D05B9778161419B85ED24B1064A0C05540C644C973DB7E80976C8FB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf459.lean",
+      "sha256": "C13E3C6D75D5D4039714D367A384BF730CA28B5F768B992E493F784E93CC49E3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf460.lean",
+      "sha256": "50019DD1619B1836D999A776EC2B800D890E637D21B8935B8CD066130C835F5E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf461.lean",
+      "sha256": "DEE20F45781DA1232A369BB761D727AF2998D4B3570410831E42E0545DD6394F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf462.lean",
+      "sha256": "BDF6CE9CEEA4EF1A8CBED73FD859E7578DDA9057B89F5EE0A88F471C72BB9291"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf463.lean",
+      "sha256": "43887BCF53C56A8A78A4226CAE4A5B46B8EDA9BAF4E89F0B704D38921956885C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf464.lean",
+      "sha256": "EF4AB2AFC2609722678869ED14C067E2ACAB52AFDE9F946A7DE6AC729160FEE1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf465.lean",
+      "sha256": "8432AD1DF5D50838D0D15B080454AE1AA18EB27B7CDF30764B0A3DC1E07EAAC5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf466.lean",
+      "sha256": "B0709EC727BB6C09D24BA0BFD2D44FCD1B091675C6CE9E2A4DBCF7D9F1000467"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf467.lean",
+      "sha256": "6DCF24CF48C9C207B256F41D5F271A079D5BE5F3B12149B53E750A13FD10A351"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf468.lean",
+      "sha256": "34D0EDBBD3171EBC7651591DD15B8DEF615637D87F672DC4F7D2CACB66BB0550"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf469.lean",
+      "sha256": "8EE1C11D9C071D140FE0E2386C00AC1E5816ED85D15B6D30B3CADD3CAE8B7E54"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf470.lean",
+      "sha256": "234CB5E40030178A46306E3217D9EC4210FDEF2915123FAEB57B263EC58D1316"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf471.lean",
+      "sha256": "F6E428571D285EC5DC70CD2CCB02EA5E4685782C5DC840ABBFECEF1042CA708A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf472.lean",
+      "sha256": "334486B2339975CA45A5043764E8D70FC2D96B4E916337E1177B806D824EE6D3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf473.lean",
+      "sha256": "48E713D83CC4257BB8F5520547AC826EE1AAEE28FA26FBF5C264645B9FA99553"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf474.lean",
+      "sha256": "E956E96CCE7A3E59F3CA5E8B2AEC857B36AD558E99E51BD8E83AAFD828187D1D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf475.lean",
+      "sha256": "2C2D8388E2EA150799C0A3376F762AD13D517D68DBEC756E7E4943F34F8D87DC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf476.lean",
+      "sha256": "C74E8D00CC91B15D6EDFFCF078A49E62CDA477AFF04E25ADB17A767E967543F0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf477.lean",
+      "sha256": "7203A63193A176201F5467352FCFE04664A0C7942878CC7804C2C10D20286276"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf478.lean",
+      "sha256": "3AB13E1EC77780567660CDDAEC19AA39091FB878FC0AACE443DAAC3D4F8CC1A9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf479.lean",
+      "sha256": "902F0072958B234086F8D1E99B73B6DC61610914D41DE43EAE50587F70F5276C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf480.lean",
+      "sha256": "66508846A017A2AFDA8C293EE7C76C713BE5EDF2BB1494B6BA15CDA1901E6E25"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf481.lean",
+      "sha256": "D13BEF3357BB691769588D2FB2BCD5622CB0F588091573D3FD486853924AC51F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf482.lean",
+      "sha256": "FD016176D19D3448C779D9E2925168350B2B20AE36D990E85EB7BC05B2D75675"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf483.lean",
+      "sha256": "AC6DE1CB694C2CC34BF2DF7C07E123B964985BCF3308616EFD1B3F21795D8C20"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf484.lean",
+      "sha256": "04FEAF6670FE4E5B44A972058910064CAC58C4EB3BC03D24AF5B6B8DB9AFB55A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf485.lean",
+      "sha256": "34B0AEAA16AB96963DD7ED4BE41550EFB5B28EFB8A858F40B453C7B82564A23F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf486.lean",
+      "sha256": "D761F9E93BB9043DC7DFAC7F42DC97E8483793B842C67B164007D13F47A44C2E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf487.lean",
+      "sha256": "741FD1087B099F4E16003339E8F7DD0AA632521B1B05FC801980DFE724E45A47"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf488.lean",
+      "sha256": "C4236C935118F5505E92C506284F10E66DFF04FB0E20AA9132AB93CBA8023864"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf489.lean",
+      "sha256": "E13A57D16535C05F403896AB08FF0F1B8A90A37776E05D1997DA2FEC8D6F2E08"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf490.lean",
+      "sha256": "6418F34715B556EA33BCED3B71FB41E3A57934B4F004933ADCEA74F49AD200A4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf491.lean",
+      "sha256": "78E979436908BC2C2ECBCAA69473321B8D2854F97112BD4446942218715CE0C8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf492.lean",
+      "sha256": "A96AE060AD03751989496807BF53FCFE4B8440E71285C2ACB62CF108647BF6D2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf493.lean",
+      "sha256": "8E409F551AADFA4E3C28236D12F8E1A3AABDCB051C0E606C01FCDC97CE0106C3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf494.lean",
+      "sha256": "C948FF7B5C050894018E95A3F2B7A57385EAB2F5EA6BCA4849D48155454C2938"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf495.lean",
+      "sha256": "A985583747223E7D6E0786488DBF0998CCEBC894B42095BE364F63B9AD228BE8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf496.lean",
+      "sha256": "38586D679CF542C9851E369DA79CF41669E698EEBB44B0B9137F61E24DF4C25B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf497.lean",
+      "sha256": "23CB3F0011AD4A8BFB472663806F5E85E49FEC2D974909C675A36098F75081FC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf498.lean",
+      "sha256": "65D4C27A92B54E924E57A8D5A59B9A9A1F52DBFC867EE639750091E6F6598064"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf499.lean",
+      "sha256": "767414D36CF06213D872E76DF471CC78BE7021FC09D679CD1E446263AF521ABD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf500.lean",
+      "sha256": "BD1A71BB572123557C64265A29C81E9D058F0A0622E85D1CFA080BA836BB654B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf501.lean",
+      "sha256": "81B5C738154D0D02EA3D5CFF945F08E214E12ECA0B190219DA7410968441F900"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf502.lean",
+      "sha256": "7F2A7CD145C01DDBD634530440108B464E50804EF3789BF8A2E4B9E4E2441DA6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf503.lean",
+      "sha256": "E0D0E57140FF03473C5872342DB891B67221B9369F453E376F3B9DFBD8F6BEEB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf504.lean",
+      "sha256": "62891D1A1B9A7C4F2556A012995FE0498B1CE813D7EE4678BBEE3E32CD0F87CD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf505.lean",
+      "sha256": "D54B28DCAECAACD123CC1CE2A5B0EC49E701F2B8FD240A4AAE823A840D7444D3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf506.lean",
+      "sha256": "C02DD02337E95D7E8481CF74FA91B579D45232D9385DFBE21544ED1C79911082"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf507.lean",
+      "sha256": "12A128C55D2A90C3FAC82C8D3ED59A094E3409ACFE1E99D38A3FA31C415A19F9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf508.lean",
+      "sha256": "DF2FFC7FB83AFFD647229E066248784EFC560F6BC3C85E62E687D1952B82D54C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf509.lean",
+      "sha256": "DB6F625D4C6EF07FE902D00F802F5B18C0A7BDC3B4669E41107FF22AD5ABF7D5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf510.lean",
+      "sha256": "246AD190FF192F1981F89D1C3D46040974FE246F3C09E44485C734C98FB506EE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf511.lean",
+      "sha256": "D0BC1852D149A78D2E8E0BA52D933FF481E8DBE314C0B2ACAC579C606A2917B7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf512.lean",
+      "sha256": "3CEE7791439FE718BCB6AC4B3C3D199571F83E5F4D03314F18CCF261A75E9EAB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf513.lean",
+      "sha256": "E590678FC6507520946D31ADC35A335465052D3932D8342D0DE2E0C7E698A215"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf514.lean",
+      "sha256": "2C60878E8EE03650179C5E801A348695210133AF03E687BBC877B9AD4DB4166D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf515.lean",
+      "sha256": "308702682B42FDAD8BBED9CE095815BD891A072F4B96FDA0654BD8785678671C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf516.lean",
+      "sha256": "FAF5FFA7BDE3F8E5C3FE71EB322CE511598E180AF48F1A752BC067B0D614974A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf517.lean",
+      "sha256": "5B0DC86D5451F23E0575A7B37385197084A965FF90B9DBF35DAC45BC2596ADBD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf518.lean",
+      "sha256": "724A28791355B88FF6E0BC4B94B154675DDABD8896B4F6DD28A2F935FDA1D421"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf519.lean",
+      "sha256": "31C4EB4B461C7ED77797BFB0D12D2E889CD213523898B9D51315575B8F943DC1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf520.lean",
+      "sha256": "1353966FA55800AB4C3DFE8D7A93A917C89FA9E129673CFB1D3254E42154B95D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf521.lean",
+      "sha256": "6C74B4AA52175862ACF6410AF5A22CF884D3AA61A293210A60AB9A1E24EAAA2D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf522.lean",
+      "sha256": "8D751F5FB496DFA2A53CB377B0013F4304C0FF86C3FCF1F3D8014DDE9D38850D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf523.lean",
+      "sha256": "304FABE40C8A5E5956CAC98D6715E50A36ADC67D7494158C325C72F138D72806"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf524.lean",
+      "sha256": "EF2AA87A9CB57D44CF1B31D95221371E725ABFFDABA9A4A2E6129107C39207D5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf525.lean",
+      "sha256": "DFCC69A8046849CE98346C52577E7090BFD33553058D55B6A48440E40A4D52BC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf526.lean",
+      "sha256": "D023139F2A76FBCC77569438A18B0BF8A28A0568F2546482CD34CE7D416E2C93"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf527.lean",
+      "sha256": "E365F8D3EF12A4B5A3550BAFF861164E1C8B70311408D0E529346614EBC331B2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf528.lean",
+      "sha256": "253D2DEE14ED6C0C91C54E6AF8B3ECD64D617F1EAC00082D01F311761CEAC3B2"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf529.lean",
+      "sha256": "D3D0EB716670E0CE6AF1716974C64A7916DA94DA2EE5146605BD2BEBD92F0DAA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf530.lean",
+      "sha256": "2238F303D2C4CEE34BB7F4AA8F43C68DD23D8A77FBD865BEE36ACDE40A4D9009"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf531.lean",
+      "sha256": "F18C64DA8B28A3E9325EAE93A889DC96B76FABCBFC31F64CDA6E97C8AF8AF963"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf532.lean",
+      "sha256": "1BF78CD54721705F5AA738454F9D1EE9A6E0BD3EB5F5ED68036B1EEE0FB4F32C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf533.lean",
+      "sha256": "215F018999CD588D115D0DB0561799472574B6317647B076F48C8C2EB47B2BEB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf534.lean",
+      "sha256": "13EAC7F92E2D4F4869E0F2211F60293A770C48F84974F0659DB2080EFAA5F950"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf535.lean",
+      "sha256": "9B7760E7DC8ADBC09A885C33CBF83E2C7D4FABAE320AE4DD2D62A387ADA6698B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf536.lean",
+      "sha256": "1DF932A3E28232DD6D6B2FD6345F067A0809F2EB85E668CA7FCF8D78FEA8107F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf537.lean",
+      "sha256": "DF384B300E0C78A5546BE90758B39BEB2E17D6FD4F1A2A065456344CDB12C57A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf538.lean",
+      "sha256": "5F00FAF670DE5F10B267DE063412255C09B5F07B269AEE3EE7A4E36AB2928F2F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf539.lean",
+      "sha256": "C5D7379EF0EC8C29559630688F0E80FBCCD52F0532A49E7469803A02C606B41C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf540.lean",
+      "sha256": "F2CEC39D1E358090B284EEA0EE3D5C38430673989185020BE36A661A8DFF704F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf541.lean",
+      "sha256": "854316F93EF1ABB9EC0F8C48A8067895CCA44E4C57DA0B8EA2E9F4C77EC1E83D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf542.lean",
+      "sha256": "AA97207D8EA055B02F2E92F5D89E2FD55BE7257196362329EF1C20694C1834EC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf543.lean",
+      "sha256": "BC237A1C1FB84325122225934DA85021869965D359639B590EFA80A4CB89349A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf544.lean",
+      "sha256": "D42E358F8F030FB57E0037639A807EF7D081D1865B67A4D799BCAE7F59FB8B2F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf545.lean",
+      "sha256": "D7F4AE566FDBC4F772B88A0EA3FC1E27E52070D74F23A1BC64F56E3B62F621F8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf546.lean",
+      "sha256": "BB4686221C726B720A30319BA9368B4D2F93F83AF27232C410FABF4DDFACA6EB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf547.lean",
+      "sha256": "D4A8695781758E94066883CE1AB08DCA088B3F11F4961D10F76074838BEBBB1D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf548.lean",
+      "sha256": "929F813AE2EEE5B35530DD96BC771CE45515337CA2326308AC6C753E05AC15B1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf549.lean",
+      "sha256": "F388727D354DA21DF04C3513A545A735DA977ED3FB77F4515E2D337E95D6E5E5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf550.lean",
+      "sha256": "57DEC811E4FE96EF38EF88B61E2DE2848688CB18309E72D68A2FFD28EB8F2677"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf551.lean",
+      "sha256": "41EC33EFE118BCE7DC1C015FAAD7EA86D0CF598D85A528414D97F226FF86196C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf552.lean",
+      "sha256": "0FF1709EF0475FF448F3C1790956D12A0E64600D4108E1A68A6776A35A6258E1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf553.lean",
+      "sha256": "1296DC20DE26C2AA0997C380CF2712AF31673B72CB51D88F01890DEE84C92EE7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf554.lean",
+      "sha256": "B11A0F4640DF405972E1C5B60974D591C4870B632A20FD88D836EE75669B9F2A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf555.lean",
+      "sha256": "57E378B9230A73ECB16B8439C4D3A2779F08FC3CE705D40BADF781A07CE1D6E3"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf556.lean",
+      "sha256": "010128125EA2BF8F8277923C976E0B65EBD68DB20C8FADB64701074AC86189F4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf557.lean",
+      "sha256": "21E4064AEBFA7D4ADBE1016450ECA1F4F074E6A70D989C1542FE76CB64BDAE41"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf558.lean",
+      "sha256": "7923C30ADA8BB1105CE1B7E784411ABD119668EF2E4C1D8A7848D40432802D44"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf559.lean",
+      "sha256": "F5906EECDA26EDE17A52C4BB1065E5E68CDF61EC88CAE40EFFA5A1FF0233BFDA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf560.lean",
+      "sha256": "85FFAD760CA5E6A87674A8525C47FCDFE8B5292CB2F0E6B2BDF6D1447A77723D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf561.lean",
+      "sha256": "E8CE8CCB08E27FC3F886F5CDCB6E1FABA19B2D66236B9D582101011DEDB77407"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf562.lean",
+      "sha256": "8657899893539838D8E03E15F957C36F3255C1477385ED43C4536B0102B166CA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf563.lean",
+      "sha256": "62D9D9E18E72B124922EA232F022CE8FA1D7BF90137D3CA5F56682250567DF57"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf564.lean",
+      "sha256": "470354285BD4E3A893FB85D89EBC1D01E1A77AC71881FE4767EA99724695D385"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf565.lean",
+      "sha256": "A46B1A37124CED3F668684BFFA02CABEB1879316EE1D482960FDB7C41257E135"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf566.lean",
+      "sha256": "1C1F2F429E75F3B4C33312E9A04EC1BCCC2493EDCF4B5C665FBE5EB80DE609FA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf567.lean",
+      "sha256": "75BCBD39D02094410E870BE7AD6924448ED3D95DC3AE26D128CD065A118C8C0D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf568.lean",
+      "sha256": "6AC1B5562813C9FFDB8C297815AD51B29B13FAAF98DAEA7543C9209A590866EE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf569.lean",
+      "sha256": "90D3F62FD97E394F0CB7EF44A9A7543636B29CBF239C44474ADCC2E9CF6EF610"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf570.lean",
+      "sha256": "FA3DD0BCC7689304B19EB0BF77CC947F09FA284F1BAB4FC9EA624F4393F55478"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf571.lean",
+      "sha256": "D8E3347A26F1968C68B36067CBEF95ED1D5362783B84F389EB98D0127EEC15AE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf572.lean",
+      "sha256": "72761A21394925E5D40E770B74F91F1FC336A370708D3A30C77E7F3B112F780A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf573.lean",
+      "sha256": "09720DE61431C32137980DF76D7AD3303544EC9FF9568B90046B051C81AF38E6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf574.lean",
+      "sha256": "F597D207FECB7C94FDD6614BEFA20EC5F0678274B205A4448D203798963F0EAF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf575.lean",
+      "sha256": "0517CDEA44463897A7523FC37141509130538987E0C83D923F9EF8BE0E513DF9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf576.lean",
+      "sha256": "CDBFB7FB78C7E47DCE8572E7C94D879086A439C011A6E3D28A5D8519FE1FFD6E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf577.lean",
+      "sha256": "5F819B6E40C6EE0543DFC79E75E46714BF2C577DF06C09311418707B496DB23A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf578.lean",
+      "sha256": "9898A1204ECBD350D981F728BA03EE2C07F045602B77E087E860E343E722C870"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf579.lean",
+      "sha256": "6B5F02366F446F5B166E71FA37F2C05FF2A1D8888C79D5E8E61D79A1001B010C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf580.lean",
+      "sha256": "6899504DD7E4673F459A48F1C74DFD8B47DA14E10C9BD79DBD5D6300FE981250"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf581.lean",
+      "sha256": "81ECD50B6F4117611D94FB10DA0AE6D34EA39A135B7375E4FF1C86668CC689DC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf582.lean",
+      "sha256": "609DC29172D1150604B31EB663789A2FBE72B9C550E54062AA69460C05E8B699"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf583.lean",
+      "sha256": "3BAF5923405E7B9AB1E44949DBA746A0CA58A780329D082DCBA9B820B4DEA760"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf584.lean",
+      "sha256": "910EE0331CE464FE0939BC34CD9C23EDD1AC843BF285778A0C639A01715DDC26"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf585.lean",
+      "sha256": "99E7A2D8FEAFE75C21B89D1322212FD1712D8ABC626C60147E15155502ABD408"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf586.lean",
+      "sha256": "58C2310B0F5B756AE983EF3DAD42ABFD1B65E160A9675FF91A0EFDD0B53684A0"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf587.lean",
+      "sha256": "BDF967A18C25DBCB5F9BF49DBDE178F153B69B6F9FF71B21BF85585583260045"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf588.lean",
+      "sha256": "8018BA41E03C1F0916CFC5598EA22B02615000356A89F1D810825A0D1723FDEF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf589.lean",
+      "sha256": "C779CB1C0B9DF90FDFE9F47D5DE5DC060B64AF80D30811E96FD15372352DD2FC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf590.lean",
+      "sha256": "35197B1D53116EF54DDC0DDC630C3B2A6E6126E998E8D310565AE49A5B65124F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf591.lean",
+      "sha256": "6F041F2356A487D910501E4E787868AEDC9F66B72694D86F9B949B6D51BC4064"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf592.lean",
+      "sha256": "FBCABE0B221A1D3F6CB3238A8AD7CA688C05BF9F989539D1056B11FD435F8166"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf593.lean",
+      "sha256": "EBAEB361FB5A9EB4D5CB423E94FB868C4B3843CABBB92C87DE32C3FE73B783FB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf594.lean",
+      "sha256": "1102D6D8B9B4A66A6E242F0077EB8A2E191FF0BBDDE657317F983F81496338DB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf595.lean",
+      "sha256": "88A375EA4AC52D9BEEBD0B7BD206EE4943339FBF835A260CBDB0E1E86A697399"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf596.lean",
+      "sha256": "C5EC26546C08F3E623994EE51DBA1AF625FEE2EE2D4576BDB19C1FFE28EDE6FB"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf597.lean",
+      "sha256": "D3ABD1E6C6CD4EFF9B66F9A9AC6614A896BD3AA84FB55C15B196000D51E3DFBC"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf598.lean",
+      "sha256": "2EF359A466970D286AD1B51E07519BB9EB21F50915B0DCF56D6AF033BD8A8F14"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf599.lean",
+      "sha256": "0FDFA48B0C235037001F2F013EE61E2EDA6370D36491E3398B51168DE03533EA"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf600.lean",
+      "sha256": "E093863C3BED805FC40AAB24CB3505BD2E9ADBB34547CD89CD451986C96DA241"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf601.lean",
+      "sha256": "F5EFADD0DBE018EA0B409B480AD369F2BF9B3D3E90CB1BD9E8454DB1114A0412"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf602.lean",
+      "sha256": "4744DDF13E71D6859679338733968667C438C66E6EE1C91B8DF56972EABD3640"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf603.lean",
+      "sha256": "F6F53E97ACA77B67BE759567CC050FA52162A7D00835AB27CFFC670F9005118F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf604.lean",
+      "sha256": "A4F9A13B09ED5C2526E68D3E206EDAC8A3A20CA24DC2E65DDE90E696BA08FA11"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf605.lean",
+      "sha256": "E148F8DB26C859F182177FCB5D5EEB37DB718201CF6D5599B2E77DBFCDE33D4B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf606.lean",
+      "sha256": "FC300A35068EF5F441C12C10C3BA9F57D90174228E55F23EE7708455D70CBF18"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf607.lean",
+      "sha256": "AC37DC61A01A6B72709AD1989A83D38D2396368A197BD63CE01E72B59E776265"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf608.lean",
+      "sha256": "A8FE59FB85338386EF39067E0463C2DB650B16449E59FD160338F8C059991AAD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf609.lean",
+      "sha256": "8BC6309FC322F5F2EA8466A9EF6EE1BBF5165462081FA3DB2BDA7420EDC623DE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf610.lean",
+      "sha256": "8E65F21273DAFCD9DE85358DFBF6D7D4A0F7CF85F229B82ECC97999506F61D54"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf611.lean",
+      "sha256": "D1DA62DEA32C166B77CA2887D810777A777C98666B42DE6F5CB73E0BB13FBC71"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf612.lean",
+      "sha256": "F419D2EB2EEDD56AD7CF11F861A5EB66730C004F7BE7EAD222F558F25281EFE9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf613.lean",
+      "sha256": "1A523AEAC2D46A6C19DE350EB899782397B0584774BF1BB5B8D9331D575257F6"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf614.lean",
+      "sha256": "B114BC9155BA329416F1FBF3B8508802544AA38AC2E82D7042EE909E70F9DD8F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf615.lean",
+      "sha256": "F82588792CFDF1796F8414B3A826EED35F5A9E07FF34D23C54A5FAA2C1316E66"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf616.lean",
+      "sha256": "1EE4B31E755A537DA6581623A874E6630BB1913F837FBF3481AC32F33D4297D1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf617.lean",
+      "sha256": "EFF25B1A25712CFC70D203C72BDDBB8F70598F686256CDBD74C377591093A83B"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf618.lean",
+      "sha256": "9763950075A8AF9333EB7755EA280254DB53CEE53128F86A3A253DF455977131"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf619.lean",
+      "sha256": "0ECA853D00298226E3C96529225599F1F6856F70197D87E72F73B3EC555B4F17"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf620.lean",
+      "sha256": "A216B870292BC6F648F5258E7BBEC3437E664E4DC20F9D6C9998D47BF96C53A9"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf621.lean",
+      "sha256": "72FDA883EFA68C89AD385E4E4DD06CBB21110F77E65D30B9BAB00178B7D726EE"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf622.lean",
+      "sha256": "639DD1D129B6F0584A48E779E03048FA3B4BD31F01F9989D41BB63483F0F494F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf623.lean",
+      "sha256": "3AF229B7199607039C9C86CBD6E6EB085CD8E01A529F79111BE405AA29635149"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf624.lean",
+      "sha256": "FD5757FE1D6352B6EC1592940C5F20AB87476C3E8D0953FB80FE0E1A13CBBC53"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf625.lean",
+      "sha256": "6C2697396217A0A4661546797CF28BB399FB4AF0DC12C717CEC92CFB693CF21C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf626.lean",
+      "sha256": "743A364E6F6F33BD6FF8ED282DB6AAF1EB133C1C81A67D4BF675BB093B692F4F"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf627.lean",
+      "sha256": "372744D0F68C5EB03881AEBD413DF6695DAB0591FCB7EFF88A5BF09CE4F99BD1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf628.lean",
+      "sha256": "83BEEFECFD9DD78449E1616A4CCCFFEF62D24E70904E50D3FC06FA2A59B40774"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf629.lean",
+      "sha256": "035052C0D257D89C7D3220833DBEFB95E50A087325E9016AE4515123F3D55526"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf630.lean",
+      "sha256": "445F81BEAD3D194B352BCE4EBA52E3459BA47BB168D10962347DDA34603759C7"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf631.lean",
+      "sha256": "7964D48DCBF175E018331BEAD485FB2381773A8DE867B6638BA2155AF24BA563"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf632.lean",
+      "sha256": "A2DDC13E02948827C6E973214C44E78E1D75D06B22CFA955B9E707B5F4C5E1EF"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Cf633.lean",
+      "sha256": "B268E6B4E545BAAC3419A38CB0FAA0D9C6F883810F3024B237A345ED53177CB5"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets10.lean",
+      "sha256": "E65183722172EB71D7B3C2738BAD9C41FAE5BA53795E55C75F39A333A2A23E8E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets11.lean",
+      "sha256": "4CBACFB2ABDE067C88B4679F9E74661BE4D3222DC29A8C5AE039B72CCC1EC771"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets12.lean",
+      "sha256": "A4B26609665C6988DDB635649711AE0BACB5CDDFC428F96AD77D360E428C88F1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets13.lean",
+      "sha256": "1343D43CA2A25F047DAE0023D90A344EF0A6240C8C5AD241E9D6CA17A0EF5D6C"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets14.lean",
+      "sha256": "34DBFB51C6A7F17F8CB4CA34F4A3A9470537ECBED7CE35459FA5D9D2FCB161D8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets2.lean",
+      "sha256": "24A0B28CE139EF4F8801E1BCBF0A9B4018D6188B8B81A76F7863151331ACE0D4"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets3.lean",
+      "sha256": "E1E1E595B69B5E0080D432CFF312821D2639675B1CD4727CCED73B84A48F4809"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets4.lean",
+      "sha256": "13D115CC4BB784E5643F45BEA6851CD937B3BDF3B2F8C81A6AB14C866A174D89"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets5.lean",
+      "sha256": "C24265F393301E17124DBDA12405C0BA9491D04CCA90B7A26F587788673B2A9E"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets6.lean",
+      "sha256": "ADF9FB7DD148C1BA483AB00F7F13CE037E5DC77197BF4965E84D46FFC29FFDBD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets7.lean",
+      "sha256": "BC160EF0C5A71730CF24937B93434EA3AF076CD54BB3450A579E2306C857CCED"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets8.lean",
+      "sha256": "870C4C0DA80B99AFBFA9BDC8C1EB34404098796B986E6C171D39E2A60CEABEAD"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Reducibility/Nets9.lean",
+      "sha256": "144D9CF27647ECC945B245527EBDC54331C865E7004F1F671F85F7C873C525D8"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup/Basic.lean",
+      "sha256": "A734B1FCF7B8A7BB6A949AF8A82ACCA78628704F957403DF0F9A0A14B8CEEF3D"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup/Comp.lean",
+      "sha256": "08A67E39C658402487B2A958B4A7EBA72FB1A512666F7E7B84411E372D863121"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup/Edge.lean",
+      "sha256": "FA95FB59E86A0A8D13A4344F9291C8CC8A2DEE75B56788A54627FC1BFF2EA38A"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup/Genus.lean",
+      "sha256": "8AFB53C55C0996677E81D96B397F391FBE555BB6B1A3493FD05B61953965A2A1"
+    },
+    {
+      "path": "upstream/fourcolor/FourColor/Walkup/Jordan.lean",
+      "sha256": "319C44D1DA089CCDEBE5983375050C43FEF6A269F2ACD0E981D53437E62A8DE1"
+    },
+    {
+      "path": "upstream/fourcolor/scripts/present_gen_native.lean",
+      "sha256": "CE291E3B8B26274A6B8B2B6EE90AE409C555A36D15341DC1C66B1160DBF140BA"
+    }
+  ]
+}
